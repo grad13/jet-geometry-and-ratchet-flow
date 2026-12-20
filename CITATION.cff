@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this theoretical framework or Lean 4 formalization, please cite it as below."
+title: "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks"
+authors:
+  - family-names: "Hamaguchi"
+    given-names: "Takuo"
+    email: "takuo-hamaguchi@proof-mining.ai"
+date-released: "2026-12-17"
+url: "https://github.com/grad13/jet-geometry-and-ratchet-flow"
+repository-code: "https://github.com/grad13/jet-geometry-and-ratchet-flow"
+license:
+  - Apache-2.0
+  - CC-BY-4.0

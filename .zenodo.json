@@ -1,0 +1,43 @@
+{
+  "upload_type": "publication",
+  "publication_type": "book",
+  "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+  "creators": [
+    {
+      "name": "Hamaguchi, Takuo"
+    }
+  ],
+  "description": "<p>Monograph PDF (214 pp.), Companion Appendix A (Mathematical Proofs, 94 pp.), Companion Appendix B (1:1 Lean 4 Ledger, 22 pp.), single-volume full edition (330 pp.), monochrome vector figures, and standalone machine-verified <strong>3-layer, 336-module Lean 4 (<code>v4.35.0</code> / Mathlib, 4,731 kernel declarations, 0 <code>sorry</code>)</strong> formalization for <em>Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks</em>.</p><p><strong>Abstract:</strong> What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract features across depth from blind randomness, why overparameterized networks generalize, and why the same architecture memorizes random labels effortlessly yet generalizes on structured tasks. Continuum limits\u2014infinite width, infinitesimal steps, and uniform hypothesis suprema\u2014fragment these questions by projecting away the finite-scale terms that drive learning.\n\nThis monograph develops a finite-scale theory without continuum limits across two books. Book I (Jet Geometry and Ratchet Flow) works directly at finite width, depth, step size, and sample size: discrete Jet Geometry shows how activation kinks and redundant neurons act as localized wavelets resolving multiscale data geometry, while Ratchet Flow shows how finite-step updates across layers and mini-batches lock signal subspaces irreversibly and self-quench once margins open. Coupling both proves that networks trained from data-blind random initialization extract shared structure and fold disconnected pockets before noise is memorized\u2014yielding direct unseen-test error bounds along the learned trajectory without capacity suprema, escaping the curse of dimensionality on structured data, and reverting to memorization when structure is absent. Book II (Scale-Native Analysis) distills the pure algebra behind these proofs over commutative rings, log-tropical cones, and linear ordered fields\u2014discrete cochain laws for kink-crossing and batch ordering, polyhedral operating windows for width, depth, and step size, and rational triangular invariants for irreversible cone compression\u2014proved in full and machine-checked in Lean 4 (336 modules, 4,731 declarations, zero sorry).</p><p><strong>License &amp; Attribution:</strong> &copy; 2026 Takuo Hamaguchi. Manuscript and appendix PDFs (<code>paper.pdf</code>, <code>appendix_proofs.pdf</code>, <code>appendix_lean.pdf</code>, <code>Jet-Geometry-and-Ratchet-Flow.pdf</code>) are licensed under <strong>CC BY 4.0</strong>. The Lean 4 formalization source code (<code>lean/</code>, <code>lean.zip</code>) is separately licensed under <strong>Apache-2.0</strong> (see <code>LICENSE</code> and <code>NOTICE</code> in the source archive). Any redistribution or derivative work must retain the attribution notice in <code>NOTICE</code>, and academic or technical works referencing this code should cite the monograph DOI.</p>",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "version": "1.0.1",
+  "language": "eng",
+  "keywords": [
+    "deep learning theory",
+    "generalization",
+    "jet geometry",
+    "ratchet flow",
+    "coherent fitting",
+    "mean elevation",
+    "nonlinear harmonic analysis",
+    "discrete wavelets",
+    "stochastic gradient descent",
+    "information geometry",
+    "scale-native analysis",
+    "limit-purged calculus",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/grad13/jet-geometry-and-ratchet-flow",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "arXiv:2612.13660",
+      "relation": "continues",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

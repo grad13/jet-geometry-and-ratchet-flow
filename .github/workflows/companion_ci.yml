@@ -1,0 +1,55 @@
+name: Package & Manifest Integrity Verified
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify-package:
+    name: Audit Three-Pillar PDFs, Manifest-to-Lean Modules, and Pure-Theory Bundle
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Three-Pillar PDFs, Lean module ledger, and pure-theory experiments
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          for req in (
+              "manifest.json",
+              "README.md",
+              "LICENSE",
+              "CITATION.cff",
+              "paper/main.pdf",
+              "paper/appendix_proofs.pdf",
+              "paper/appendix_lean.pdf",
+              "lean/lakefile.toml",
+              "lean/lake-manifest.json",
+              "lean/lean-toolchain",
+              "lean/Paper.lean",
+          ):
+              assert Path(req).is_file(), f"Missing required release file: {req}"
+          assert not Path("docs").exists(), "Retired companion website docs/ must not exist"
+
+          manifest = json.loads(Path("manifest.json").read_text(encoding="utf-8"))
+          chapters = manifest.get("chapters", [])
+          assert len(chapters) >= 1, "Expected >= 1 chapter in manifest.json"
+          for ch in chapters:
+              lm = Path(ch["lean_module"])
+              assert lm.is_file(), f"Missing Lean module for chapter {ch['id']}: {lm}"
+
+          yamls = sorted(Path("experiments/settings").glob("*.yaml"))
+          nbs = sorted(Path("experiments/colab").glob("*.ipynb"))
+          scripts = sorted(Path("experiments/scripts").glob("*.py"))
+          assert manifest.get("pure_theory") is True and len(manifest.get("experiments", {})) == 0
+          assert not yamls and not nbs and not scripts, (
+              f"pure_theory=true expects 0 YAMLs/Colabs/scripts, found "
+              f"settings={len(yamls)}, colab={len(nbs)}, scripts={len(scripts)}"
+          )
+          print(f"Three-Pillar release audit PASS: 3 PDFs, {len(chapters)} manifest chapters, pure_theory=true.")
+          PY

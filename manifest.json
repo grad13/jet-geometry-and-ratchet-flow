@@ -1,0 +1,2424 @@
+{
+  "standard_version": "1.0",
+  "pure_theory": true,
+  "release_stage": "theory_v1",
+  "series_id": "80-textbook",
+  "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+  "short_title": "Jet Geometry and Ratchet Flow",
+  "author": "Takuo Hamaguchi",
+  "email": "takuo-hamaguchi@proof-mining.ai",
+  "year": 2026,
+  "github_repo": "grad13/jet-geometry-and-ratchet-flow",
+  "requirements": {
+    "1_latex_paper": "paper/main.tex",
+    "3_lean_entrypoint": "lean/Paper.lean",
+    "4_experiments_root": "experiments"
+  },
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "Chapter 2.1-2.4. Discrete Second-Jet Algebra, Faa di Bruno Factorization, and the Half-Adder Ratchet",
+      "latex": "paper/chapters/ch02_second_jet_algebra/s01_discrete_fa_di_bruno_identity.tex",
+      "lean_module": "lean/Paper/Chapters/Ch02_SecondJetAlgebra/SecondOrderFaaDiBruno.lean",
+      "statements": [
+        {
+          "id": "Theorem 2.1",
+          "anchor": "thm-2-1",
+          "title": "Exact Discrete Second-Order Faa di Bruno Identity",
+          "lean_theorems": [
+            "Paper.Chapters.Ch02_SecondJetAlgebra.SecondOrderFaaDiBruno.discrete_second_order_faa_di_bruno"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 2.2",
+          "anchor": "thm-2-2",
+          "title": "Associativity and Exact Depth-L Linear Channel Decomposition",
+          "lean_theorems": [
+            "Paper.Chapters.Ch02_SecondJetAlgebra.SecondOrderFaaDiBruno.jet2_associativity_and_depth_L_collapse"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 2.3",
+          "anchor": "thm-2-3",
+          "title": "Half-Adder Group Law and Orthogonal Carry Decomposition",
+          "lean_theorems": [
+            "Paper.Chapters.Ch02_SecondJetAlgebra.HalfAdderStageRatchet.half_adder_group_and_carry_orthogonality"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 2.4",
+          "anchor": "thm-2-4",
+          "title": "Part A / Part B Invariance, Porteous Intrinsic Second Derivative, and Stage Ratchet",
+          "lean_theorems": [
+            "Paper.Chapters.Ch02_SecondJetAlgebra.HalfAdderStageRatchet.partA_partB_porteous_and_ratchet"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch0_dyn",
+      "title": "Chapter 2.5. Finite-Time Part B to Part A Stage Transition",
+      "latex": "paper/chapters/appendix_b_lean/index.tex",
+      "lean_module": "lean/Paper/Chapters/Ch02_SecondJetAlgebra/FiniteTimeStageTransition.lean",
+      "statements": [
+        {
+          "id": "Theorem 2.5",
+          "anchor": "thm-2-6",
+          "title": "Finite-Time Discrete-SGD Transition: Part B Escape, Traversal, and Part A Lock",
+          "lean_theorems": [
+            "Paper.Chapters.Ch02_SecondJetAlgebra.FiniteTimeStageTransition.finite_time_partB_to_partA_transition"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch_coupling_metric",
+      "title": "Chapter 3.1-3.2. Metric Birth and n=3 EoS Self-Stabilization Coupling",
+      "latex": "paper/chapters/ch04_third_jet_cascades/s02_curvature_drift_multidimensional_rank_birth.tex",
+      "lean_module": "lean/Paper/Chapters/Ch04_ThirdJetCascades/MetricBirthStabilization.lean",
+      "statements": [
+        {
+          "id": "Theorem 3.1",
+          "anchor": "thm-3-1-coupling",
+          "title": "Metric Birth Equation on Singular Fibers",
+          "lean_theorems": [
+            "Paper.Chapters.Ch04_ThirdJetCascades.MetricBirthStabilization.metric_birth_equation"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 3.2",
+          "anchor": "thm-3-2-coupling",
+          "title": "n=3 Metric Evolution and EoS Self-Stabilization Coupling Equation",
+          "lean_theorems": [
+            "Paper.Chapters.Ch04_ThirdJetCascades.MetricBirthStabilization.metric_evolution_and_eos_coupling"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 3.1B",
+          "anchor": "thm-3-1b-multidim-birth",
+          "title": "Multi-Dimensional Finite-t Rank Birth, Curvature-Birth Coupling, and Full-Hessian Drift",
+          "lean_theorems": [
+            "Paper.Chapters.Ch04_ThirdJetCascades.MetricBirthStabilization.cokernel_schur_metric_birth",
+            "Paper.Chapters.Ch04_ThirdJetCascades.MetricBirthStabilization.stationary_saddle_auto_metric_birth",
+            "Paper.Chapters.Ch04_ThirdJetCascades.MetricBirthStabilization.finite_t_rank_birth",
+            "Paper.Chapters.Ch04_ThirdJetCascades.MetricBirthStabilization.bilinear_family_metric_evolution",
+            "Paper.Chapters.Ch04_ThirdJetCascades.MetricBirthStabilization.full_hessian_directional_derivative"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch_coupling_third",
+      "title": "Chapter 3.3. Third-Order Jets, Cascades, and Discrete 3rd-Order Faa di Bruno",
+      "latex": "paper/chapters/appendix_b_lean/index.tex",
+      "lean_module": "lean/Paper/Chapters/Ch04_ThirdJetCascades/ThirdJetCascadeFaaDiBruno.lean",
+      "statements": [
+        {
+          "id": "Theorem 3.3",
+          "anchor": "thm-3-3-coupling",
+          "title": "3-Jet Associativity, L + 3 C(L,2) Cascade Decomposition, and Selection Rule",
+          "lean_theorems": [
+            "Paper.Chapters.Ch04_ThirdJetCascades.ThirdJetCascadeFaaDiBruno.third_jet_associativity_cascade_and_selection",
+            "Paper.Chapters.Ch04_ThirdJetCascades.ThirdJetCascadeFaaDiBruno.depth_L_third_jet_cascade_decomposition"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 3.4",
+          "anchor": "thm-3-4-coupling",
+          "title": "Smoothness-Free Discrete Third-Order Faa di Bruno Identity",
+          "lean_theorems": [
+            "Paper.Chapters.Ch04_ThirdJetCascades.ThirdJetCascadeFaaDiBruno.discrete_third_order_faa_di_bruno_and_selection",
+            "Paper.Chapters.Ch04_ThirdJetCascades.ThirdJetCascadeFaaDiBruno.unconditional_discrete_third_order_faa_di_bruno_and_selection"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch1",
+      "title": "Chapter 4. Dual Plancherel Identity and Two-Sided Littlewood-Paley Frames",
+      "latex": "paper/chapters/ch06_dual_plancherel/s02_dual_plancherel_identity.tex",
+      "lean_module": "lean/Paper/Chapters/Ch06_DualPlancherel/DualPlancherelSelection.lean",
+      "statements": [
+        {
+          "id": "Theorem 4.1",
+          "anchor": "thm-1-1",
+          "title": "Dual Kronecker-Laplacian Plancherel Identity",
+          "lean_theorems": [
+            "Paper.Chapters.Ch06_DualPlancherel.DualPlancherelSelection.dual_kronecker_laplacian_plancherel",
+            "Paper.Chapters.Ch06_DualPlancherel.DualPlancherelSelection.dual_cross_hessian_plancherel"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 4.2",
+          "anchor": "thm-1-2",
+          "title": "Symmetry Selection Rule and Forbidden Band Vanishing",
+          "lean_theorems": [
+            "Paper.Chapters.Ch06_DualPlancherel.DualPlancherelSelection.symmetry_selection_rule_vanishing"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 4.3",
+          "anchor": "thm-1-3",
+          "title": "Two-Sided Littlewood-Paley Frame Equivalence",
+          "lean_theorems": [
+            "Paper.Chapters.Ch06_DualPlancherel.LittlewoodPaleyFrame.two_sided_littlewood_paley_frame",
+            "Paper.Chapters.Ch06_DualPlancherel.LittlewoodPaleyFrame.littlewood_paley_frame_sharpness_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch2",
+      "title": "Chapter 5. First-Order Symmetric Vanishing and Second-Jet Mother Wavelets",
+      "latex": "paper/chapters/ch07_mother_wavelets/index.tex",
+      "lean_module": "lean/Paper/Chapters/Ch07_MotherWavelets/SymmetricVanishingQuartic.lean",
+      "statements": [
+        {
+          "id": "Theorem 5.1",
+          "anchor": "thm-2-1-wavelet",
+          "title": "First-Order Symmetric Vanishing Theorem",
+          "lean_theorems": [
+            "Paper.Chapters.Ch07_MotherWavelets.SymmetricVanishingQuartic.first_order_symmetric_vanishing"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 5.2",
+          "anchor": "thm-2-2-wavelet",
+          "title": "Quartic Squared Truncation Accuracy and Non-Symmetric Converse",
+          "lean_theorems": [
+            "Paper.Chapters.Ch07_MotherWavelets.SymmetricVanishingQuartic.quartic_squared_truncation_and_converse"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 5.3",
+          "anchor": "thm-2-3-wavelet",
+          "title": "Second-Jet Differential Mother-Wavelet Expansion for tanh",
+          "lean_theorems": [
+            "Paper.Chapters.Ch07_MotherWavelets.TanhSecondJetWavelet.tanh_second_jet_mother_wavelet"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 5.4",
+          "anchor": "thm-2-4-wavelet",
+          "title": "Piecewise-Linear ReLU Ramp and Compactly Supported Hat Wavelets",
+          "lean_theorems": [
+            "Paper.Chapters.Ch07_MotherWavelets.ReluWaveletsDirichletH1.relu_kink_haar_and_hat_wavelets"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 5.5",
+          "anchor": "thm-2-5-wavelet",
+          "title": "Dirichlet H1 Wavelet Orthogonality for ReLU and tanh",
+          "lean_theorems": [
+            "Paper.Chapters.Ch07_MotherWavelets.ReluWaveletsDirichletH1.dirichlet_h1_orthogonality"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 5.6",
+          "anchor": "thm-2-6-wavelet",
+          "title": "ReLU Oblique Mixed-Hessian Curvature Leak",
+          "lean_theorems": [
+            "Paper.Chapters.Ch07_MotherWavelets.ReluObliqueCurvatureLeak.oblique_mixed_hessian_curvature_leak"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 5.7",
+          "anchor": "thm-2-7-wavelet",
+          "title": "Smooth tanh Oblique Curvature Leak and Inverse Activation Dichotomy",
+          "lean_theorems": [
+            "Paper.Chapters.Ch07_MotherWavelets.TanhObliqueDichotomy.tanh_oblique_leak_and_activation_dichotomy"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch3",
+      "title": "Chapter 6. Redundancy-Tension-Frequency Uncertainty Principle",
+      "latex": "paper/chapters/appendix_b_lean/index.tex",
+      "lean_module": "lean/Paper/Chapters/Ch08_Uncertainty/LipschitzSmoothUncertainty.lean",
+      "statements": [
+        {
+          "id": "Theorem 6.1",
+          "anchor": "thm-3-1",
+          "title": "Universal Lipschitz Tension-Split Uncertainty Principle",
+          "lean_theorems": [
+            "Paper.Chapters.Ch08_Uncertainty.LipschitzSmoothUncertainty.universal_lipschitz_tension_split_uncertainty"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 6.2 & Corollary 6.3",
+          "anchor": "thm-3-2",
+          "title": "Smooth Excess-Tension Heisenberg Bound, Dipole Tightness & Bernstein Gate",
+          "lean_theorems": [
+            "Paper.Chapters.Ch08_Uncertainty.LipschitzSmoothUncertainty.antipodal_second_diff_excess_tension_bound",
+            "Paper.Chapters.Ch08_Uncertainty.LipschitzSmoothUncertainty.smooth_excess_tension_heisenberg_bound",
+            "Paper.Chapters.Ch08_Uncertainty.BernsteinDirichletGate.neural_bernstein_dirichlet_gate",
+            "Paper.Chapters.Ch08_Uncertainty.DipoleUncertaintyWitness.dipole_uncertainty_saturation_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch4",
+      "title": "Chapter 7.1-7.2. Dual-Frequency Filter Law and 2D Spectrogram Dichotomy",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch14_CrossHessianSpectralDepth/FourQuadrantFilter.lean",
+      "statements": [
+        {
+          "id": "Theorem 7.1",
+          "anchor": "thm-4-1",
+          "title": "Four-Quadrant Dual-Frequency Filter Law",
+          "lean_theorems": [
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.FourQuadrantFilter.four_quadrant_dual_frequency_filter"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 7.2",
+          "anchor": "thm-4-2",
+          "title": "2D Spectrogram Propagation Dichotomy",
+          "lean_theorems": [
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.SpectrogramStaircaseDichotomy.spectrogram_staircase_vs_corner_dichotomy"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch6",
+      "title": "Chapter 7.3. Holonomy Carry Gating, Local-Minimum Kernel Inclusion, and Anisotropy Barrier",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/AppA_SupportingLemmas/HolonomyCarryKurtosis.lean",
+      "statements": [
+        {
+          "id": "Theorem 7.5",
+          "anchor": "thm-6-5",
+          "title": "Finite-eta / Edge of Stability = Holonomy Low-Pass Gating of Carry",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.HolonomyCarryKurtosis.nyquist_ceiling_and_coherent_carry_gating"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 7.6",
+          "anchor": "thm-6-6-flat-upgrades",
+          "title": "Local-Minimum Kernel Inclusion, K-Batch Suppression, and d_eff < 4 Anisotropy Barrier",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpectralAndHinges.FlatMinimaPrimitives.theorem_5_1b_psd_local_min_kernel_inclusion",
+            "Paper.Library.CoherentFitting.SpectralAndHinges.FlatMinimaPrimitives.theorem_5_2b_scale_pullback_hessian",
+            "Paper.Chapters.AppA_SupportingLemmas.HolonomyCarryKurtosis.minibatch_singular_freezing",
+            "Paper.Library.CoherentFitting.SpectralAndHinges.FlatMinimaPrimitives.theorem_5_3c_K_batch_amgm_suppression",
+            "Paper.Chapters.AppA_SupportingLemmas.HolonomyCarryKurtosis.multidim_effective_rank_threshold"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch10_dag_bundling",
+      "title": "Chapter 10.5. Tree-Like Data DAGs, Continuous Laplacians, and Near-Leaf Label Bundling",
+      "latex": "paper/chapters/ch09_data_laplacians/s01_tree_like_data_dags.tex",
+      "lean_module": "lean/Paper/Chapters/Ch09_DataLaplacians/DataDAGLabelBundling.lean",
+      "statements": [
+        {
+          "id": "Theorem 10.4",
+          "anchor": "thm-10-4-dag",
+          "title": "Tree-Like DAG Spectral-Gap Preservation and Collapse Converse",
+          "lean_theorems": [
+            "Paper.Chapters.Ch09_DataLaplacians.DataDAGLabelBundling.tree_like_dag_spectral_gap_and_collapse"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 10.5",
+          "anchor": "thm-10-5-bundling",
+          "title": "Near-Leaf Label Bundling as Quotient Dirichlet Form and Cut-Depth Energy Law",
+          "lean_theorems": [
+            "Paper.Chapters.Ch09_DataLaplacians.DataDAGLabelBundling.label_bundling_quotient_dirichlet_and_cutoff"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch12_discrete_separation",
+      "title": "Chapter 19.1-19.2. Finite Operating Windows and the Limit-Purge Principle: Forgetful Projections, Finite-Window Separation, and Scaling Rigidity",
+      "latex": "paper/chapters/ch18_limit_purged_calculus/s01_log_linear_scaling_calculus.tex",
+      "lean_module": "lean/Paper/Chapters/Ch18_LimitPurgedCalculus/ForgetfulProjectionSeparation.lean",
+      "statements": [
+        {
+          "id": "Proposition 15.3",
+          "anchor": "thm-part5-forgetful-projection-noncomm",
+          "title": "Abelianization Projection and Singular-Stratum Non-Commutativity",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.ForgetfulProjectionSeparation.half_adder_abelianization_and_kernel_split",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.ForgetfulProjectionSeparation.singular_stratum_non_commutativity",
+            "Paper.Library.LimitPurged.SingularStratumProjection.skew_commutator_non_commutativity"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Proposition 16.5",
+          "anchor": "thm-part5-finite-window-separation",
+          "title": "Finite-Window Ratio Separation versus Asymptotic Vanishing",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.ForgetfulProjectionSeparation.finite_window_ratio_separation",
+            "Paper.Library.LimitPurged.ForgetfulProjection.finite_window_separation_non_sufficiency_and_non_necessity",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.DiscreteContinuousSeparation.periodic_wave_refutes_finite_cutoff_m2",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.DiscreteContinuousSeparation.triangleWave_periodic_refutes_finite_cutoff_m2"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 19.5",
+          "anchor": "thm-5-1-contagion",
+          "title": "Multi-Invariant Scaling Rigidity, Polarity Cycles, and Dyadic Quarantine",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.ScalingRigidityQuarantine.multi_invariant_scaling_rigidity_and_holonomy",
+            "Paper.Library.LimitPurged.DyadicScalingWindow.general_dim_kernel_ray_scaling_cone_iff"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 19.7",
+          "anchor": "thm-part5-operating-window-triangle",
+          "title": "Operating Window Triangle and Phase-Transition Collapse",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.ScalingRigidityQuarantine.operating_window_triangle_and_phase_transition"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Corollary 19.8",
+          "anchor": "cor-part5-width-depth-separation",
+          "title": "Width and Depth Scaling Separation",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.ScalingRigidityQuarantine.width_and_depth_scaling_separation"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Proposition 19.12",
+          "anchor": "thm-3-6-separation",
+          "title": "Single-Link Continuum Contamination and Discrete-Continuous Separation",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.DiscreteContinuousSeparation.discrete_continuous_separation"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Corollary 19.13",
+          "anchor": "cor-part5-compositional-taylor-collapse",
+          "title": "Compositional Depth-L Cubic Taylor Trust-Radius Collapse",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.DiscreteContinuousSeparation.composed_layer_cubic_remainder_cascade"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch13_emergent_limit_purged",
+      "title": "Chapter 19.3-19.4. Schedule-Space Discrete Chen-Holonomy Duality and Kink-Crossing Carry",
+      "latex": "paper/chapters/ch18_limit_purged_calculus/s03_discrete_l_evy_area.tex",
+      "lean_module": "lean/Paper/Chapters/Ch18_LimitPurgedCalculus/EmergentLimitPurged.lean",
+      "statements": [
+        {
+          "id": "Proposition 19.10",
+          "anchor": "thm-5-3-levy",
+          "title": "Discrete Levy Area and Epoch Permutation Holonomy",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.EmergentLimitPurged.discrete_levy_area_and_permutation_holonomy"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 19.11",
+          "anchor": "thm-part5-chen-holonomy-duality",
+          "title": "Schedule-Space Discrete Chen-Holonomy Duality",
+          "lean_theorems": [
+            "Paper.Library.LimitPurged.DiscreteChenHolonomy.discrete_chen_holonomy_duality",
+            "Paper.Library.LimitPurged.DiscreteChenHolonomy.discrete_chen_holonomy_linear_fields",
+            "Paper.Library.LimitPurged.EpochPartitionLevyArea.discrete_chen_holonomy_commuting_or_single_step_kill"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Proposition 19.14",
+          "anchor": "thm-5-4-kink",
+          "title": "Finite-Step ReLU Kink-Crossing Secant Gate and Switching Carry",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.EmergentLimitPurged.relu_kink_crossing_secant_and_switching_carry"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch02b_singular_filtration",
+      "title": "Chapter 2B. Intrinsic Singular Jet Filtration, Gauge Inertness, and Pitchfork Normal Form",
+      "latex": "paper/chapters/ch03_singular_filtration/s01_intrinsic_jet_filtration.tex",
+      "lean_module": "lean/Paper/Chapters/Ch03_SingularFiltration/IntrinsicFiltration.lean",
+      "statements": [
+        {
+          "id": "Theorem 2B.1",
+          "anchor": "thm-filtration-tb",
+          "title": "Intrinsic Singular Jet Filtration, Multidim Rank Birth, and Gauge Inertness",
+          "lean_theorems": [
+            "Paper.Chapters.Ch03_SingularFiltration.IntrinsicFiltration.intrinsic_filtration_gauge_invariance",
+            "Paper.Chapters.Ch04_ThirdJetCascades.MultidimRankBirth.multidim_finite_t_rank_birth",
+            "Paper.Chapters.Ch04_ThirdJetCascades.MultidimRankBirth.saddle_birth_and_K2_inert",
+            "Paper.Chapters.Ch03_SingularFiltration.IntrinsicFiltration.continuous_gauge_symmetry_mem_K2_str",
+            "Paper.Chapters.Ch03_SingularFiltration.IntrinsicFiltration.transversality_forces_K2_str_eq_bot"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch03b_info_geo",
+      "title": "Chapter 4. Singular Information Geometry: Dual Christoffel Pullback and Radical Schur Shift",
+      "latex": "paper/chapters/appendix_b_lean/index.tex",
+      "lean_module": "lean/Paper/Chapters/Ch05_InfoGeoDuality/InfoGeoPullback.lean",
+      "statements": [
+        {
+          "id": "Proposition 5.1",
+          "anchor": "prop-4-1-infogeo",
+          "title": "Specialization of Part A / Part B / n=3 Jet Calculus to Exponential-Family KL Loss",
+          "lean_theorems": [
+            "Paper.Chapters.Ch05_InfoGeoDuality.InfoGeoPullback.exp_family_kl_jet_specialization"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 4.2",
+          "anchor": "thm-4-2-singular-infogeo",
+          "title": "Dual Christoffel Pullback, Radical Schur Shift, and Singular Self-Duality",
+          "lean_theorems": [
+            "Paper.Chapters.Ch05_InfoGeoDuality.InfoGeoPullback.amari_info_geo_pullback",
+            "Paper.Chapters.Ch05_InfoGeoDuality.SingularDualConnections.connection_invariance_and_exact_boundary",
+            "Paper.Chapters.Ch05_InfoGeoDuality.SingularDualConnections.polarized_dual_connection_identity",
+            "Paper.Chapters.Ch05_InfoGeoDuality.SingularDualConnections.radical_christoffel_equals_schur_shift"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch08b_hinge_optimize",
+      "title": "Chapter 8B. Cross-Hessian Hinge Geometry, Depth L >= 3 Necessity, and Diagonal Blindness",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch14_CrossHessianSpectralDepth/CrossHessianHinge.lean",
+      "statements": [
+        {
+          "id": "Theorem 8B.1",
+          "anchor": "thm-hinge-master",
+          "title": "The Cross-Hessian Hinge Theorem (Poincare, PSD Range, Kron Schur)",
+          "lean_theorems": [
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.CrossHessianHinge.poincare_cross_hessian_bound",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.CrossHessianHinge.psd_range_containment",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.CrossHessianHinge.block_kron_schur"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 8B.4",
+          "anchor": "thm-hinge-blindness",
+          "title": "Full-Parameter Diagonal Blindness and Joint Schur Instability",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.DiagonalBlindnessPermeability.diagonal_blindness_and_joint_schur"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch02b_pitchfork",
+      "title": "Chapter 2B.2. Reduced Discrete Pitchfork Normal Form",
+      "latex": "paper/chapters/appendix_b_lean/index.tex",
+      "lean_module": "lean/Paper/Chapters/Ch03_SingularFiltration/PitchforkNormalForm.lean",
+      "statements": [
+        {
+          "id": "Proposition 2B.2",
+          "anchor": "prop-pitchfork-gd",
+          "title": "End-to-End Discrete Pitchfork Normal Form",
+          "lean_theorems": [
+            "Paper.Chapters.Ch03_SingularFiltration.PitchforkNormalForm.pitchfork_normal_form_gd"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch08b_orbit_nogo",
+      "title": "Chapter 8B.2. Linear / Fixed-Kernel No-Go, Local Partitions, and Macro-Orbit Equivariance",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch14_CrossHessianSpectralDepth/OrbitEquivarianceNoGo.lean",
+      "statements": [
+        {
+          "id": "Theorem 8B.2",
+          "anchor": "thm-hinge-nogo",
+          "title": "Linear / Fixed-Kernel No-Go, Local-Partition Trade-Off, and Macro-Orbit Equivariance",
+          "lean_theorems": [
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.OrbitEquivarianceNoGo.linear_fixed_kernel_nogo",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.OrbitEquivarianceNoGo.disjoint_partition_tradeoff",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.OrbitEquivarianceNoGo.macro_orbit_equivariance"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch08b_depth_necessity",
+      "title": "Chapter 8B.3. Multiscale Hierarchies Demand Depth L >= 3",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch14_CrossHessianSpectralDepth/DepthThreeSpatialGating.lean",
+      "statements": [
+        {
+          "id": "Theorem 8B.3",
+          "anchor": "thm-hinge-depth",
+          "title": "Shallow L=2 Leakage vs. Deep L >= 3 Clamp and Spatial Gating",
+          "lean_theorems": [
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.DepthThreeSpatialGating.shallow_leakage_vs_deep_clamp",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.DepthThreeSpatialGating.head_block_gating_compression"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch3_redundant",
+      "title": "Chapter 6.3. Mean-Variance Redundant-Energy Decomposition and Exact Dilution",
+      "latex": "paper/chapters/ch08_uncertainty/s03_mean_variance_fiber_dilution.tex",
+      "lean_module": "lean/Paper/Chapters/Ch08_Uncertainty/RedundantEnergyDilution.lean",
+      "statements": [
+        {
+          "id": "Theorem 6.4",
+          "anchor": "thm-3-5-redundant",
+          "title": "Mean-Variance Redundant-Energy Decomposition and Exact Fiber Dilution",
+          "lean_theorems": [
+            "Paper.Chapters.Ch08_Uncertainty.RedundantEnergyDilution.redundant_energy_mean_variance_and_dilution"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 8B.18",
+          "anchor": "thm-hinge-dual-boost",
+          "title": "Dual Schur Coordinates, Discrete Hyperbolic Boost, and Additive CE Clock",
+          "lean_theorems": [
+            "Paper.Chapters.Ch12_HyperbolicCoupledAlignment.HyperbolicSumDifference.dual_schur_coordinates_and_discrete_hyperbolic_boost"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch08b_multilayer_ceiling",
+      "title": "Chapter 8B.5. Distribution Preservation, Finite Depth Ceiling L_max, Permeability Cascade, and Ratio Law",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch14_CrossHessianSpectralDepth/BareDepthCeiling.lean",
+      "statements": [
+        {
+          "id": "Theorem 8B.5",
+          "anchor": "thm-hinge-depth-ceiling",
+          "title": "Laplacian Distortion Ceiling, CNN/MLP Separation, and Residual Bypass",
+          "lean_theorems": [
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.BareDepthCeiling.laplacian_distortion_ceiling_and_cnn_mlp_separation"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 8B.6",
+          "anchor": "thm-hinge-permeability-ratio",
+          "title": "Bottom-Up Permeability Cascade and Trunk-Cancelling Sensitivity Ratio",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.DiagonalBlindnessPermeability.bottom_up_permeability_cascade",
+            "Paper.Chapters.AppA_SupportingLemmas.DiagonalBlindnessPermeability.trunk_cancelling_sensitivity_ratio"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch08b_fa_bn",
+      "title": "Chapter 8B.6. Initial Feedback Alignment to Backprop Transition and BatchNorm Common-Mode Reset",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch15_SpacetimeRatchetClosure/PullbackIgnition.lean",
+      "statements": [
+        {
+          "id": "Theorem 8B.7",
+          "anchor": "thm-hinge-fa-bn",
+          "title": "Initial Feedback Alignment to Backprop Transition and BatchNorm Common-Mode Reset",
+          "lean_theorems": [
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.PullbackIgnition.feedback_alignment_to_backprop_transition",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.PullbackIgnition.batchnorm_common_mode_reset"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch08b_vanilla_ratio",
+      "title": "Chapter 8B.7. Arbitrary-Depth Vanilla CE-SGD 1-Step and T-Step Trajectory Ratio Law",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch14_CrossHessianSpectralDepth/MultilayerSensitivityRatio.lean",
+      "statements": [
+        {
+          "id": "Theorem 8B.8",
+          "anchor": "thm-hinge-vanilla-ratio",
+          "title": "Arbitrary-Depth Vanilla CE-SGD 1-Step and T-Step Trajectory Ratio Law",
+          "lean_theorems": [
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.MultilayerSensitivityRatio.vanilla_multilayer_one_step_ratio",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.MultilayerSensitivityRatio.vanilla_multilayer_trajectory_ratio"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch08b_ratio_discharge",
+      "title": "Chapter 8B.7(3). Fully Discharged Arbitrary-Depth Vanilla ReLU RR CE-SGD Ratio Law",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch14_CrossHessianSpectralDepth/MultilayerSensitivityRatio.lean",
+      "statements": [
+        {
+          "id": "Theorem 8B.9",
+          "anchor": "thm-hinge-vanilla-ratio",
+          "title": "Valley-Corridor Arbitrary-Depth Vanilla ReLU RR CE-SGD Ratio Law (Clean & Mislabeled Private)",
+          "lean_theorems": [
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.MultilayerSensitivityRatio.discharged_multilayer_rr_ratio",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.MultilayerSensitivityRatio.mislabeled_private_rr_ratio"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch08b_jet_bundle",
+      "title": "Chapter 8B.8. Universal Learning Law on the Multilayer Jet Bundle",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch10_RatchetSemigroup/DinhInvariantShearElevation.lean",
+      "statements": [
+        {
+          "id": "Theorem 8B.10",
+          "anchor": "thm-hinge-dinh-mv",
+          "title": "Universal Dinh-Invariant Mean-Variance Law, Shear Dilution, and Joint K-Tension",
+          "lean_theorems": [
+            "Paper.Chapters.Ch10_RatchetSemigroup.DinhInvariantShearElevation.dinh_invariant_interface_mean_variance_law"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 8B.11",
+          "anchor": "thm-hinge-jet-cascade",
+          "title": "Multilayer 2-Jet/3-Jet Cascade, Laplacian Distortion Split, and ResNet Identity Law",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.MultilayerJetCascade.multilayer_jet_cascade_and_architectures"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch08b_margin_lockstep",
+      "title": "Chapter 8B.9. Euler Kernel-Area-Gain Identity, Margin-Forced Gain Floor, and Loss-Budget Lock-Step",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/AppA_SupportingLemmas/MarginLockStepGramParity.lean",
+      "statements": [
+        {
+          "id": "Theorem 8B.12",
+          "anchor": "thm-hinge-margin-lockstep",
+          "title": "Euler Kernel-Area-Gain Identity, Margin-Forced Gain Floor, and Loss-Budget Lock-Step",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.MarginLockStepGramParity.margin_forced_gain_floor_and_lockstep"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 8B.15",
+          "anchor": "thm-hinge-gram-parity",
+          "title": "Two-Class Gram Permeability Ceiling and Parity-Jet Dichotomy (ReLU vs. tanh)",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.MarginLockStepGramParity.two_class_gram_ceiling_and_parity_jet_dichotomy"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 8B.16",
+          "anchor": "thm-hinge-gram-three-term",
+          "title": "Exact Three-Term Gram Regression Split, Shared-Gate Floor, and E_perp Dilution",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.MarginLockStepGramParity.two_class_gram_three_term_split_and_dilution"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_tanh_nl",
+      "title": "Chapter 14.2(1). Order-k_* (M2) Discrete-Jet Nonlinearity Floor and Finite-Scale Euler Defect",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/WaveletNonlinearityDefect.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.1",
+          "anchor": "prop-ch10-tanh-nl-cs",
+          "title": "Order-k_* (M2) Active Discrete-Jet Nonlinearity Floor and Finite-Scale Euler Defect Cauchy-Schwarz Bound",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.WaveletNonlinearityDefect.m2_discrete_euler_defect_eq_half_jet2",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.WaveletNonlinearityDefect.abs_m2_discrete_euler_defect_le",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.WaveletNonlinearityDefect.m2_euler_defect_cs",
+            "Paper.Chapters.AppA_SupportingLemmas.NonlinearitySelfBoost.m2_active_nonlinearity_floor",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.WaveletNonlinearityDefect.sum_pow_six_ge"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_amgm_boost",
+      "title": "Chapter 14.2(2)-(4). Box-Free Arbitrary-Depth AM-GM Self-Boosting, C=3 Contrast Dichotomy, and Global Energy Ceiling",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/AppA_SupportingLemmas/NonlinearitySelfBoost.lean",
+      "statements": [
+        {
+          "id": "Propositions 14.2-14.4",
+          "anchor": "prop-ch10-amgm-ntk-floor",
+          "title": "Box-Free Arbitrary-Depth AM-GM NTK Floor, Softmax-Nullspace Contrast Dichotomy, and eta^2-Dissipation Floor",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.NonlinearitySelfBoost.arbitrary_depth_amgm_ntk_floor",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.AMGMContrastBoost.prop_P2_depth3_amgm_ntk_floor",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.AMGMContrastBoost.contrast_basis_orthonormal",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.AMGMContrastBoost.softmax_nullspace_common_mode_invariant",
+            "Paper.Chapters.AppA_SupportingLemmas.NonlinearitySelfBoost.exact_polarization_decoupling",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.AMGMContrastBoost.phase0_unit_alignment_readout",
+            "Paper.Chapters.AppA_SupportingLemmas.NonlinearitySelfBoost.global_energy_ceiling",
+            "Paper.Chapters.AppA_SupportingLemmas.NonlinearitySelfBoost.finite_step_dissipation_floor"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_ratchet_metric",
+      "title": "Chapter 14.3(1). Discrete Ratchet Metric Flow: Shear-Invariant Wedge Volume and Relative Loewner Induction",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/Semigroupoid/RatchetMetric.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.6",
+          "anchor": "prop-ch10-ratchet-metric-algebra",
+          "title": "Discrete Ratchet Metric Algebra: Shear-Invariant Wedge Volume, Square-Root-Free Loewner Flow, and Relative Private Contraction",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.Semigroupoid.RatchetMetric.det_ofVectors_eq_wedge_sum",
+            "Paper.Chapters.Ch10_RatchetSemigroup.RatchetSemigroupoidClosure.shear_invariance_det_and_schur",
+            "Paper.Library.RatchetFlow.Semigroupoid.RatchetMetricContraction.congruence_add_relLeak_lower",
+            "Paper.Library.RatchetFlow.Semigroupoid.RatchetMetricContraction.ratchet_metric_induction",
+            "Paper.Chapters.Ch10_RatchetSemigroup.RatchetSemigroupoidClosure.ratchet_log_det_telescope",
+            "Paper.Library.RatchetFlow.Semigroupoid.RatchetMetricContraction.relative_private_clean_contraction_uniform"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_twojet_primal_dual",
+      "title": "Chapter 14.3(2). Universal 2-Jet Secant-Leak Decomposition and Primal-Dual Bivector Area Pairing",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/Semigroupoid/UniversalTwoJetSecant.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.8",
+          "anchor": "prop-ch10-universal-twojet-and-primal-dual",
+          "title": "Order-k_* (M2) Universal 2-Jet Secant-Leak Decomposition and Primal-Dual Bivector Area Pairing",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.Semigroupoid.UniversalTwoJetSecant.chordSecant_bounds",
+            "Paper.Library.RatchetFlow.Semigroupoid.UniversalTwoJetSecant.sibling_diff_eq_symSecant",
+            "Paper.Library.RatchetFlow.Semigroupoid.UniversalTwoJetSecant.sibling_avg_eq_evenTwoJet",
+            "Paper.Chapters.AppA_SupportingLemmas.SecantBridgeGaussNewton.universal_twojet_secant_diff",
+            "Paper.Library.RatchetFlow.Semigroupoid.UniversalTwoJetSecant.sibling_step_pushforward_split",
+            "Paper.Chapters.Ch10_RatchetSemigroup.RatchetSemigroupoidClosure.contrast_gram_cocycle_assembly",
+            "Paper.Library.RatchetFlow.Semigroupoid.UniversalTwoJetSecant.areaPairing_eq_bivector_inner",
+            "Paper.Chapters.AppA_SupportingLemmas.SecantBridgeGaussNewton.areaPairing_primal_dual_shear",
+            "Paper.Library.RatchetFlow.Semigroupoid.UniversalTwoJetSecant.areaPairing_sq_le_det_mul_det"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_nongronwall_loo",
+      "title": "Chapter 14.3(3). Spectral-Theorem-Free Self-Adjoint Gauss-Newton Contraction and Summable Residual-Dissipation Stability",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/Semigroupoid/GaussNewtonResidualContraction.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.9",
+          "anchor": "prop-ch10-nongronwall-gn-loo",
+          "title": "Spectral-Theorem-Free Gauss-Newton Contraction and Summable Residual-Dissipation Perturbation Bound",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.Semigroupoid.GaussNewtonResidualContraction.gauss_newton_self_adjoint_contraction",
+            "Paper.Chapters.AppA_SupportingLemmas.SecantBridgeGaussNewton.gauss_newton_contraction_and_residual_dissipation"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_general_dim_cocycle",
+      "title": "Chapter 14.4(1). General-C Contrast Cocycle, Grassmannian Alignment, and Degree Stratification",
+      "latex": "paper/chapters/ch10_ratchet_semigroup/s02_ratchet_states_semigroupoid_closure.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/Semigroupoid/GeneralDimCocycle.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.10(1)",
+          "anchor": "prop-ch10-general-dim-cocycle",
+          "title": "General-C Softmax Nullspace, Phase-0 Unit Alignment, r x r Log-Det Telescope, and Dinh-Invariant Grassmannian Alignment",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.Semigroupoid.GeneralDimCocycle.softmax_nullspace_invariant_general_C",
+            "Paper.Library.RatchetFlow.Semigroupoid.GeneralDimCocycle.phase0_unit_alignment_general_C",
+            "Paper.Library.RatchetFlow.Semigroupoid.GeneralDimCocycle.ratchet_relLower_induction",
+            "Paper.Chapters.Ch11_GrassmannianMatrixAMGM.GrassmannianAlignment.ratchet_log_det_telescope_gen",
+            "Paper.Library.RatchetFlow.Semigroupoid.GeneralDimCocycle.det_lowerTriangular_congruence",
+            "Paper.Library.RatchetFlow.Semigroupoid.GeneralDimCocycle.areaDet_upperTriangular_shear",
+            "Paper.Library.RatchetFlow.Semigroupoid.GeneralDimCocycle.grassmannAlign_gl_invariant",
+            "Paper.Chapters.Ch11_GrassmannianMatrixAMGM.GrassmannianAlignment.grassmannAlign_dinh_invariant",
+            "Paper.Library.RatchetFlow.Semigroupoid.GeneralDimCocycle.grassmannAlign_le_one",
+            "Paper.Library.RatchetFlow.Semigroupoid.GeneralDimCocycle.degree_stratification_scaling"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_matrix_amgm_floor",
+      "title": "Chapter 14.4(2). Arbitrary-Depth, Arbitrary-Rank Positive-Semidefinite Matrix AM-GM NTK Floor",
+      "latex": "paper/chapters/ch10_ratchet_semigroup/s02_ratchet_states_semigroupoid_closure.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/GrassmannAMGM/MatrixTraceDetAMGM.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.11(1)",
+          "anchor": "prop-ch10-matrix-amgm-floor",
+          "title": "Arbitrary-Rank PSD Trace-Determinant AM-GM Inequality and Arbitrary-Depth Matrix AM-GM NTK Floor",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.GrassmannAMGM.MatrixTraceDetAMGM.posSemidef_trace_mul_ge_r_det",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.MatrixTraceDetAMGM.posDef_trace_mul_ge_r_det",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.MatrixAMGMFloor.gram_areaPairing_sq_le_det_mul_det",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.MatrixAMGMFloor.arbitrary_depth_rank_matrix_amgm_floor",
+            "Paper.Chapters.Ch11_GrassmannianMatrixAMGM.MatrixAMGMPinching.arbitrary_depth_rank_gram_amgm_floor",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.MatrixAMGMFloor.depth3_rank2_matrix_amgm_floor"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_lorentz_boost_balance",
+      "title": "Chapter 14.4(3a). Signature-(r,r) Lorentzian Boost Cancellation, Interlayer Matrix Balance, and Dinh Trace Commutator",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch11_GrassmannianMatrixAMGM/GrassmannianAlignment.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.10(2a)",
+          "anchor": "prop-ch10-lorentz-boost-balance",
+          "title": "Signature-(r,r) Block Boost Cancellation, All-Orders Interlayer Matrix Balance, and Dinh Trace Commutator Identity",
+          "lean_theorems": [
+            "Paper.Chapters.Ch11_GrassmannianMatrixAMGM.GrassmannianAlignment.indefiniteBalance_metric_cancellation",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.IndefiniteSignatureBalance.interlayer_matrix_balance_conservation",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.IndefiniteSignatureBalance.trace_gram_mul_sub_trace_sq_eq_commutator",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.IndefiniteSignatureBalance.trace_sq_le_trace_gram_mul"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_cocycle_rank_handoff",
+      "title": "Chapter 14.4(3b). One-Step 2-Jet Cocycle Assembly, Singular-to-Open-Cone Rank Birth Handoff, and Sequential Schur Invariance",
+      "latex": "paper/chapters/ch10_ratchet_semigroup/s02_ratchet_states_semigroupoid_closure.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/Semigroupoid/FlagPullbackSemigroupoid.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.10(2b)",
+          "anchor": "prop-ch10-cocycle-rank-handoff",
+          "title": "One-Step 2-Jet Residual Assembly, Singular-Fiber vs. Constructive Open-Cone Rank Handoff, Cholesky Pullback, and General-C Principal-Minor Schur Invariance",
+          "lean_theorems": [
+            "Paper.Chapters.Ch10_RatchetSemigroup.RatchetSemigroupoidClosure.contrast_gram_cocycle_assembly",
+            "Paper.Library.RatchetFlow.Semigroupoid.RatchetFlowCocycle.gram_ratchet_step",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BilateralLoewnerCones.singular_fiber_no_rank_birth_general_r",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BilateralLoewnerCones.constructive_metric_birth_schur_floor_general_r",
+            "Paper.Library.RatchetFlow.Semigroupoid.RatchetMetricContraction.relLowerBound_implies_det_and_schur",
+            "Paper.Library.RatchetFlow.Semigroupoid.FlagPullbackSemigroupoid.seqSchur_chain_closure"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_tanh_kurtosis_pinching",
+      "title": "Chapter 14.4(4). Radially Damped L2p-Kurtosis Pinching and Two-Zone (M2) Wavelet IPR Contraction",
+      "latex": "paper/chapters/ch10_ratchet_semigroup/s02_ratchet_states_semigroupoid_closure.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/GrassmannAMGM/WaveletKurtosisPinching.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.11(2b)",
+          "anchor": "prop-ch10-tanh-kurtosis-pinching",
+          "title": "Radially Damped L2p-Kurtosis Pinching, Discrete Chebyshev Identity, and Two-Zone (M2) Wavelet IPR Contraction",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.GrassmannAMGM.WaveletKurtosisPinching.radially_damped_lp_pinching",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.WaveletKurtosisPinching.radially_damped_ipr_contraction",
+            "Paper.Chapters.Ch11_GrassmannianMatrixAMGM.MatrixAMGMPinching.m2_two_zone_wavelet_ipr_contraction"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_adm_foliation",
+      "title": "Chapter 14.5(1). Lower-Triangular Borel-Sylvester Foliation, Gauss-Codazzi Schur Step, and Tree Pushforward",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/ConesAndBregman/BorelSylvesterFoliation.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.12(1)",
+          "anchor": "prop-ch10-adm-foliation",
+          "title": "Discrete ADM Borel Lapse-Shift Evolution, Momentum Symplectic Identity, Gauss-Codazzi Step, and Tree 2-Jet Pushforward",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.BorelSylvesterTraceSkew.borelSylvester_triad_exact_evolution",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BorelSylvesterFoliation.borelSylvester_momentum_symplectic_identity",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BorelSylvesterFoliation.borelSylvester_schur_step",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BorelTreePushforward.borelSylvester_indefinite_trace_and_skew_step",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BorelTreePushforward.borelSylvester_universal_tree_pushforward",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BorelTreePushforward.borelSylvester_balance_propagation"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_discrete_raychaudhuri",
+      "title": "Chapter 14.5(2). Velocity Trace-Shear-Skew Split, Maclaurin Shear, Skew-Vorticity, and Riccati Arrival",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/ConesAndBregman/TraceStrainSkewSplit.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.12(2)",
+          "anchor": "prop-ch10-discrete-raychaudhuri",
+          "title": "Optical Velocity Pythagoras, PSD Maclaurin Shear Ceiling, Skew-Vorticity Floor, and Discrete Riccati / Dyadic Arrival Bounds",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.BorelSylvesterTraceSkew.velocity_pythagoras_and_sq_trace",
+            "Paper.Library.RatchetFlow.ConesAndBregman.TraceStrainSkewSplit.rank2_det_add_one_kinematic_split",
+            "Paper.Library.RatchetFlow.ConesAndBregman.TraceStrainSkewSplit.sym_posSemidef_det_rpow_le_sub_shear_sq",
+            "Paper.Library.RatchetFlow.ConesAndBregman.TraceStrainSkewSplit.skew_add_one_det_sq_ge_one_add_frobSq",
+            "Paper.Chapters.AppA_SupportingLemmas.BorelSylvesterTraceSkew.discrete_riccati_focusing_arrival",
+            "Paper.Library.RatchetFlow.ConesAndBregman.RiccatiSuperlinearArrival.discrete_riccati_multiplicative_arrival",
+            "Paper.Library.RatchetFlow.ConesAndBregman.RiccatiSuperlinearArrival.discrete_superlinear_unlocking_time",
+            "Paper.Library.RatchetFlow.ConesAndBregman.RiccatiSuperlinearArrival.two_step_forward_backward_tidal_identity",
+            "Paper.Library.RatchetFlow.ConesAndBregman.RiccatiSuperlinearArrival.volume_radius_second_diff_identity"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_trapped_surface",
+      "title": "Chapter 14.5(3a). Bilateral Primal-Dual PSD Cones, Singular-Fiber No-Go, and Constructive Schur Birth",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/ConesAndBregman/BilateralLoewnerCones.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.13(1)",
+          "anchor": "prop-ch10-trapped-surface",
+          "title": "Bilateral Anti-Trapped Forward Invariance, Arbitrary-Rank Singular-Fiber No-Go, and Rational Apparent-Horizon Schur Birth Floor",
+          "lean_theorems": [
+            "Paper.Chapters.Ch13_BilateralConesBregmanQuenching.BilateralConesCrossover.bilateralLoewner_cone_invariant_and_amgm_boost",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BilateralLoewnerCones.singular_fiber_no_rank_birth_general_r",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BilateralLoewnerCones.constructive_metric_birth_schur_floor_general_r"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_memorization_horizon",
+      "title": "Chapter 14.5(3b). Coherent Generalization Cone vs. Tight Denominator-C Memorization Horizon",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch13_BilateralConesBregmanQuenching/BilateralConesCrossover.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.13(2)",
+          "anchor": "prop-ch10-memorization-horizon",
+          "title": "Coherent Generalization Cone Contraction, Denominator-C Memorization Horizon, Softmax Residual Decay, and Schur-vs-Precision Masking Gap",
+          "lean_theorems": [
+            "Paper.Chapters.Ch13_BilateralConesBregmanQuenching.BilateralConesCrossover.coherent_generalization_cone_vs_crossover_margin",
+            "Paper.Library.RatchetFlow.ConesAndBregman.CrossoverMarginCeiling.softmax_residual_decay_and_m2_bounded_slice",
+            "Paper.Library.RatchetFlow.ConesAndBregman.CrossoverMarginCeiling.channel_wise_schur_vs_precision_masking_gap"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_discrete_ricci_weyl",
+      "title": "Chapter 14.5(4a). Orthogonal Four-Tensor Ricci-Weyl & Four-Form Bianchi Split and Holonomy Defect",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/ConesAndBregman/FourTensorOrthogonality.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.14(1)",
+          "anchor": "prop-ch10-discrete-ricci-weyl",
+          "title": "Orthogonal Bianchi & Ricci-Weyl Pythagoras, Exact Dimension Thresholds (n=2,3,4), and Mini-Batch Holonomy Bianchi Defect",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.ConesAndBregman.FourTensorOrthogonality.sym2Bivector_orthogonal_skewAlternation",
+            "Paper.Library.RatchetFlow.ConesAndBregman.FourTensorOrthogonality.singleTrace_kulkarniNomizu_and_adjoint",
+            "Paper.Chapters.AppA_SupportingLemmas.OrthogonalFourTensorBlockSplit.fourTensor_orthogonal_pythagoras",
+            "Paper.Library.RatchetFlow.ConesAndBregman.FourTensorDimensionThresholds.algCurv_pure_scalar_of_n_eq_2",
+            "Paper.Library.RatchetFlow.ConesAndBregman.FourTensorDimensionThresholds.traceFreePart_eq_zero_of_n_eq_3",
+            "Paper.Library.RatchetFlow.ConesAndBregman.FourTensorDimensionThresholds.gramBivector_eq_half_kulkarniNomizu",
+            "Paper.Library.RatchetFlow.ConesAndBregman.FourTensorDimensionThresholds.traceFreePart_nonzero_witness_n4",
+            "Paper.Library.RatchetFlow.ConesAndBregman.FourTensorDimensionThresholds.holonomy_skewAlternation_eq_four_thirds_wedge"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_coherent_private_split",
+      "title": "Chapter 14.5(4b). Five-Way Coherent-Private Metric Split, Schur Coupling, and Quadratic Private Weyl Birth",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/ConesAndBregman/CoherentPrivateBlockSplit.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.14(2)",
+          "anchor": "prop-ch10-coherent-private-split",
+          "title": "Five-Way Orthogonal Coherent-Private Metric Split, 1-Step Schur Coupling, Ricci-Flat Weyl Family, and p=2 Quadratic Weyl Birth",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.ConesAndBregman.CoherentPrivateBlockSplit.blockSymMat_five_way_pairwise_orth",
+            "Paper.Chapters.AppA_SupportingLemmas.OrthogonalFourTensorBlockSplit.blockSymMat_five_way_orthogonal_pythagoras",
+            "Paper.Library.RatchetFlow.ConesAndBregman.CoherentPrivateBlockSplit.schur_complement_one_step_coupling",
+            "Paper.Library.RatchetFlow.ConesAndBregman.CoherentPrivateBlockSplit.coherentPrivateTraceFree_singleTrace_eq_zero",
+            "Paper.Library.RatchetFlow.ConesAndBregman.CoherentPrivateBlockSplit.coherentPrivateTraceFree_normSq",
+            "Paper.Library.RatchetFlow.ConesAndBregman.CoherentPrivateBlockSplit.traceFree_quadratic_priv_birth_p2"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_bulk_unsaturation_amgm",
+      "title": "Chapter 14.6(1a). Box-Free Markov Outlier Cardinality, Bulk-Outlier Matrix AM-GM Floor, and Gram-Schmidt Determinant Stability",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/BulkUnsaturationAMGM.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.16(1a)",
+          "anchor": "prop-ch10-bulk-unsaturation-amgm",
+          "title": "Markov Outlier Cardinality Ceiling, Zero-d_min Bulk-Outlier Matrix AM-GM Floor, and r=2 Outlier Determinant Lower Bound",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.BulkUnsaturationAMGM.markov_outlier_cardinality_bound",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.SpatialRatchetMorphism.bulk_outlier_matrix_amgm_floor",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.BulkUnsaturationAMGM.sym2_gram_schmidt_outlier_det_lower"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_hyperbolic_bregman_ridge",
+      "title": "Chapter 14.6(2). Order-k_* (M2) Dual Secant-Bregman Sandwich, Ridge-Mahalanobis Ceilings, 1-Hop Self-Echo, and Dissipation Ceiling",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/SecantBregmanRidge.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.16(2)",
+          "anchor": "prop-ch10-hyperbolic-bregman-ridge",
+          "title": "Order-k_* (M2) Dual Secant-Bregman Sandwich, Ridge-Mahalanobis Split Ceilings, 1-Hop PSD Self-Echo, and Prop P4 Bregman Ceiling",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.SecantBregmanRidge.ridge_mahalanobis_unit_ceiling",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.SpatialRatchetMorphism.ridge_mahalanobis_split_ceiling",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.SecantBregmanRidge.m2_secant_bregman_sandwich",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.SecantBregmanRidge.self_referential_direct_adjoint_psd",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.SecantBregmanRidge.prop_P4_bregman_dissipation_ceiling"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_rmsnorm_bulk_transfer",
+      "title": "Chapter 14.6(3). Horizontal RMSNorm Euler Orthogonality, Markov-IPR Bulk Unsaturation Transfer, and Planted-Row No-Go",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/RMSNormBulkTransfer.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.17(1)",
+          "anchor": "prop-ch10-rmsnorm-bulk-transfer",
+          "title": "RMSNorm Step Secant, 0-Homogeneous Euler Orthogonality, Markov-IPR Bulk Unsaturation Floor, and sqrt(m) Planted-Row No-Go",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.RMSNormBulkTransfer.rmsnorm_step_secant_eq",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.RMSNormBulkTransfer.rmsnorm_euler_orthogonality",
+            "Paper.Chapters.AppA_SupportingLemmas.RMSNormBulkConditioning.markov_ipr_bulk_unsaturation_floor",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.RMSNormBulkTransfer.rmsnorm_planted_row_nogo"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_depth_one_toolkit",
+      "title": "Chapter 14.6(4a). Depth-One Softmax Fisher, Quadratic Remainder, and Discrete Bernoulli Comparison Toolkit",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/DepthOneClosureToolkit.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.17(2a)",
+          "anchor": "prop-ch10-depth-one-toolkit",
+          "title": "AM-GM Cubic Nonlinear Constant, Softmax Fisher Quadratic Form, Softmax Remainder, and Discrete Bernoulli Cubic Comparison",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.DepthOneClosureToolkit.amgm_cubic_nonlinear_const",
+            "Paper.Chapters.AppA_SupportingLemmas.RMSNormBulkConditioning.softmax_fisher_quadForm_le",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.DepthOneClosureToolkit.softmax_quad_rem_0p10",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.DepthOneClosureToolkit.discrete_bernoulli_cubic_comparison"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_finite_gaussian_conditioning",
+      "title": "Chapter 14.6(4b). Finite-Width Two-Sided Subspace Orthogonal Projection and Gram-Schmidt Onsager Cancellation",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/FiniteGaussianConditioning.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.17(2b)",
+          "anchor": "prop-ch10-finite-gaussian-conditioning",
+          "title": "Two-Sided Orthogonal Matrix Projection Decomposition and Gram-Schmidt Onsager Memory Cancellation",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.RMSNormBulkConditioning.two_sided_proj_orthogonal_decomp",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.FiniteGaussianConditioning.gram_schmidt_onsager_cancellation"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_jet_base_simplicity_closure",
+      "title": "Chapter 14.7(1a). Neuron-Free Base-Space Softmax CE Hoeffding Descent, Simplicity-Bias Stopping Dichotomy, and Division-Free 2-Jet Metric Birth",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/LogitSpaceCELossBounds.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.18(1)",
+          "anchor": "thm-ch10-base-simplicity-closure",
+          "title": "Base-Space LSE Hoeffding Smoothness, One-Step Descent, Simplicity-Bias Stopping Dichotomy, and Singular-Fiber 2-Jet Metric Birth",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.LogitSpaceCELossBounds.per_sample_residual_sq_bounds",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.LogitSpaceCELossBounds.base_residual_frobenius_floor_of_loss_gt",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.LogitSpaceCELossBounds.exp_avg_le_exp_half_sq",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.LogitSpaceCELossBounds.lse_bregman_nonneg",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.LogitSpaceCELossBounds.lse_quad_upper_0p10",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.LogitSpaceCELossBounds.empirical_ce_quad_descent_upper_0p10",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetBaseSimplicityClosure.jetMetric1_quad_eq_norm_sq",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetBaseSimplicityClosure.jetMetric1_fiber_quotient",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetBaseSimplicityClosure.base_space_one_step_descent",
+            "Paper.Chapters.AppA_SupportingLemmas.BaseSimplicityMinibatch.simplicity_bias_finite_horizon_dichotomy",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetBaseSimplicityClosure.singular_fiber_two_jet_metric_birth"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_frequency_laplacian_self_regulation",
+      "title": "Chapter 14.7(2a). Data-Laplacian Two-Sided Cancellation Bracket, Polysemous Log-Odds Equilibrium at Zero Weight Decay, and Inverted-U Frequency Envelope",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/ContextDirichletEquilibrium.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.19(1)",
+          "anchor": "thm-ch10-frequency-laplacian-self-regulation",
+          "title": "Data-Laplacian Spectral Cancellation Bracket, Polysemous Centered Log-Odds Minimizer, Frequency-Cancelled Variance Ceiling, and Inverted-U Peak",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.ContextDirichletEquilibrium.two_sided_laplacian_cancellation_bracket",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.ContextDirichletEquilibrium.monosemous_poincare_coherence",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.ContextDirichletEquilibrium.polysemous_reverse_poincare_cancellation",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.ContextDirichletEquilibrium.polysemous_ce_global_minimizer",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.ContextDirichletEquilibrium.polysemousEqLogit_norm_sq_le",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.ContextDirichletEquilibrium.minibatch_frequency_cancelled_exact_envelope",
+            "Paper.Chapters.AppA_SupportingLemmas.BaseSimplicityMinibatch.minibatch_frequency_cancelled_variance_ceiling",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.FrequencyLaplacianSelfRegulation.realizable_ce_discrete_exp_recursion",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.FrequencyLaplacianSelfRegulation.realizable_ce_discrete_log_lower_bound",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.FrequencyLaplacianSelfRegulation.inverted_u_frequency_norm_envelope",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.FrequencyLaplacianSelfRegulation.inverted_u_peak_attained_at_pStar",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.FrequencyLaplacianSelfRegulation.inverted_u_endpoint_vanishing"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_minibatch_laplacian_variance",
+      "title": "Chapter 14.7(2b). Finite-Population Without-Replacement Mini-Batch Variance Floor Below log C and Data-Laplacian Poincare Attenuation",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/PowersetCardVariance.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.19(2)",
+          "anchor": "thm-ch10-minibatch-laplacian-variance",
+          "title": "Exact Finite-Population Without-Replacement Mini-Batch Variance Non-Fixation Below log C and Within-Valley Poincare Variance Bound",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.PowersetCardVariance.ce_residual_norm_sq_lower_bound",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.MiniBatchLaplacianVariance.minibatch_variance_no_critical_fixed_point",
+            "Paper.Chapters.AppA_SupportingLemmas.BaseSimplicityMinibatch.minibatch_within_valley_variance_poincare_bound"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_two_phase_jet_ratchet_closure",
+      "title": "Chapter 14.7(3). Finite-Width Stein 16/5 Quartic Root, Arbitrary-Rank Outlier Determinant Transfer, and Two-Phase Bulk-Ratchet Closure",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/TwoPhaseJetRatchetClosure.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.20",
+          "anchor": "thm-ch10-two-phase-stein-closure",
+          "title": "Stein Quartic Root Bound, Discrete Rademacher Stein Identity, General-Rank Outlier Determinant Floor, muP Outlier Excision, and Two-Phase Closure",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.TwoPhaseJetRatchetClosure.mild_step_strict_injectivity",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.TwoPhaseJetRatchetClosure.invariant_trap_unreachable_across_steps",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.TwoPhaseJetRatchetClosure.stein_quartic_root_bound",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.TwoPhaseJetRatchetClosure.rademacher_discrete_stein_eq",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.TwoPhaseJetRatchetClosure.l4_markov_outlier_cardinality_bound",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.TwoPhaseJetRatchetClosure.general_rank_outlier_det_lower",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.TwoPhaseJetRatchetClosure.mup_outlier_pairing_frob_le",
+            "Paper.Chapters.AppA_SupportingLemmas.TwoPhaseJetClosure.unified_two_phase_jet_ratchet_closure"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_mild_eta_zero_tube_discharge",
+      "title": "Chapter 14.7(4). Surjectivity-Free Mild-Step Invariant-Subspace Avoidance and Finite-Step Two-Batch Holonomy Commutator",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/MildEtaZeroTubeDischarge.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.21(1)",
+          "anchor": "thm-ch10-zero-tube-lono-discharge",
+          "title": "Surjectivity-Free Mild-Step Orthogonal-Projector Distance Floor and Finite-Step Two-Batch Holonomy Witness",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.BaseSimplicityMinibatch.mild_eta_secant_bi_lipschitz_injective",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.MildEtaZeroTubeDischarge.mild_eta_invariant_subspace_distance_floor",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.MildEtaZeroTubeDischarge.finite_step_linear_holonomy_commutator",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.MildEtaZeroTubeDischarge.finite_step_linear_holonomy_two_by_two_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch11_kurtosis_fiber_freezing_threshold",
+      "title": "Chapter 11.3(5). Coordinate-Free O(d)-Equivariant Directional-Kurtosis Fiber-Freezing Law and Elliptical vs. Rotated Sparse/ICA Dichotomy",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpectralAndHinges/KurtosisFiberFreezingThreshold.lean",
+      "statements": [
+        {
+          "id": "Theorem 11.7",
+          "anchor": "thm-6-7-kurtosis-freezing",
+          "title": "Distribution-Free Directional-Kurtosis Fiber-Freezing Threshold, O(d) Equivariance, Elliptical Scale-Mixture Barrier, and Rotated Sparse-Rademacher Freezing",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpectralAndHinges.KurtosisFiberFreezingThreshold.rankOnePerturbNormSq",
+            "Paper.Library.CoherentFitting.SpectralAndHinges.KurtosisFiberFreezingThreshold.distribution_free_fiber_log_drift_split",
+            "Paper.Chapters.AppA_SupportingLemmas.HolonomyCarryKurtosis.universal_kurtosis_fiber_freezing_threshold",
+            "Paper.Library.CoherentFitting.SpectralAndHinges.KurtosisFiberFreezingThreshold.rotated_ica_principal_axis_kurtosis_threshold",
+            "Paper.Library.CoherentFitting.SpectralAndHinges.KurtosisFiberFreezingThreshold.independent_coord_universal_kurtosis_threshold",
+            "Paper.Chapters.AppA_SupportingLemmas.HolonomyCarryKurtosis.sparse_heavy_tail_high_dim_freezing_vs_elliptical_barrier"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch13_affine_biased_relu_euler",
+      "title": "Chapter 13.4(3). Universal Adjacent-Layer Affine Euler Work Identity with Homogeneity Defect, Biased ReLU/LeakyReLU Lock-Step, and Bias DC-Centering",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/HyperbolicCoupled/AffineBiasedReLUEuler.lean",
+      "statements": [
+        {
+          "id": "Theorem 13.8",
+          "anchor": "thm-hinge-affine-biased-euler",
+          "title": "Universal Affine Euler Work with Pointwise Defect, Biased ReLU and LeakyReLU Trajectory Lock-Step, and Zero-Sum Readout / Bias Centering vs. Cho-Saul Wall",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.AffineBiasedReLUEuler.universal_affine_interface_work_with_defect",
+            "Paper.Chapters.AppA_SupportingLemmas.AffineEulerBiasCentering.universal_adjacent_affine_layers_euler_defect_identity",
+            "Paper.Chapters.AppA_SupportingLemmas.AffineEulerBiasCentering.homogeneous_adjacent_affine_layers_exact_euler_conservation",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.AffineBiasedReLUEuler.affine_biased_relu_lockstep_trajectory_bound",
+            "Paper.Chapters.AppA_SupportingLemmas.AffineEulerBiasCentering.homogeneous_adjacent_minibatch_sgd_lockstep_bound",
+            "Paper.Chapters.AppA_SupportingLemmas.AffineEulerBiasCentering.readout_zerosum_and_bias_centering_break_chosaul_dc_wall",
+            "Paper.Chapters.AppA_SupportingLemmas.AffineEulerBiasCentering.bias_free_chosaul_common_mode_collinearity"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_wavelet_absorbed_ratchet_closure",
+      "title": "Chapter 14.7(5a). Wavelet-Absorbed Dual Tail Outlier Silencing, Non-Wavelet Shifted-ReLU^2 Monopoly Converse, and Unit-Determinant Borel Shear Closure",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/PillarNecessity/WaveletAbsorbedRatchetClosure.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.22(1)",
+          "anchor": "thm-ch10-wavelet-absorbed-outlier-silencing",
+          "title": "Order-k_* (M2) Wavelet-Tail Outlier Pairing Discharge vs. Malicious Non-Wavelet Tail Monopoly and Borel Unit-Determinant Shear Closure",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.PillarNecessity.WaveletAbsorbedRatchetClosure.wavelet_tail_outlier_pairing_discharge",
+            "Paper.Library.CoherentFitting.PillarNecessity.WaveletAbsorbedRatchetClosure.malicious_nonwavelet_tail_monopoly_witness",
+            "Paper.Library.CoherentFitting.PillarNecessity.WaveletAbsorbedRatchetClosure.borel_lower_shear_det_one",
+            "Paper.Library.CoherentFitting.PillarNecessity.WaveletAbsorbedRatchetClosure.borel_shear_invariant_gram_det_growth",
+            "Paper.Chapters.Ch17_NecessitySufficiency.MotherWaveletNecessity.shear_free_wavelet_ratchet_closure"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_rmsnorm_wavelet_spike_immunity",
+      "title": "Chapter 14.7(5b). Order-k_* (M2) Quantile Bulk Survival Without l_infty Bounds and Pre-Layer RMSNorm Wavelet-Tail Spike Self-Silencing",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/PillarNecessity/RMSNormWaveletSpikeImmunity.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.22(2)",
+          "anchor": "thm-ch10-rmsnorm-wavelet-spike-immunity",
+          "title": "Order-k_* (M2) Quantile Bulk Gram Floor, Pre-Layer RMSNorm Spike Self-Silencing (General and Compact Support), and Macroscopic IPR_4 Coexistence",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.PillarNecessity.RMSNormWaveletSpikeImmunity.rmsnorm_m2_planted_spike_bulk_window",
+            "Paper.Library.CoherentFitting.PillarNecessity.RMSNormWaveletSpikeImmunity.m2_quantile_bulk_gram_floor_without_linf",
+            "Paper.Chapters.Ch17_NecessitySufficiency.MotherWaveletNecessity.rmsnorm_m2_spike_immune_pairing_closure",
+            "Paper.Library.CoherentFitting.PillarNecessity.RMSNormWaveletSpikeImmunity.rmsnorm_m2_compact_exact_zero_spike_pairing",
+            "Paper.Library.CoherentFitting.PillarNecessity.RMSNormWaveletSpikeImmunity.rmsnorm_single_spike_ipr4_ge"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_coupled_optimizer_self_alignment",
+      "title": "Chapter 14.7(6). Physical Capacity Ceiling, Coupled Bonding Self-Alignment from Exact Orthogonality, and Two-Batch Discrete-Holonomy Saddle Escape",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/GrassmannAMGM/GrassmannCapacityBarriers.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.23",
+          "anchor": "thm-ch10-coupled-bonding-holonomy",
+          "title": "Dimension-Counting Capacity Ceiling, One-Step Orthogonality Healing, Permanent Full-Batch Saddle Trap, and Two-Batch Holonomy Escape",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.GrassmannAMGM.GrassmannCapacityBarriers.under_capacity_pairing_and_align_zero",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.GrassmannCapacityBarriers.sufficient_capacity_canonical_witness",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.CoupledOptimizerSelfAlignment.coupledIso_bonding_antibonding_closed_form",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.CoupledOptimizerSelfAlignment.one_step_orthogonality_recovery",
+            "Paper.Chapters.Ch12_HyperbolicCoupledAlignment.CoupledAlignmentHolonomy.coupledIso_anti_alignment_self_healing",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.CoupledOptimizerSelfAlignment.full_batch_saddle_trapped_forever",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.CoupledOptimizerSelfAlignment.posDef_anticommutator_eq_zero_iff",
+            "Paper.Chapters.Ch12_HyperbolicCoupledAlignment.CoupledAlignmentHolonomy.two_batch_discrete_holonomy_saddle_escape"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_active_laplacian_schur_coercivity",
+      "title": "Chapter 14.7(7). Arbitrary Block-(r_1, r_2) Borel-Schur Inter-Stage Shear Annihilation and N-Free Active-Laplacian Coercivity Under Underparameterization",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/RatchetFlow/GrassmannAMGM/SchurComplementInvariance.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.24",
+          "anchor": "thm-ch10-schur-active-coercivity",
+          "title": "Block-Borel Schur Shear Invariance Without Adiabatic Gaps and N-Free Active-Shell Bregman Descent Under r_task <= m < N",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.GrassmannAMGM.SchurComplementInvariance.orthoFine_orthog_and_gram",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.SchurComplementInvariance.block_gram_det_eq_mul_schurFine",
+            "Paper.Library.RatchetFlow.GrassmannAMGM.SchurComplementInvariance.multi_stage_borel_schur_invariance",
+            "Paper.Chapters.AppA_SupportingLemmas.BlockBorelSchurCoercivity.multi_stage_simultaneous_ratchet_growth",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.ActiveLaplacianSchurCoercivity.underparam_full_ntk_det_zero",
+            "Paper.Chapters.AppA_SupportingLemmas.BlockBorelSchurCoercivity.active_laplacian_shell_underparam_descent",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.ActiveLaplacianSchurCoercivity.sufficient_active_rank_underparam_witness",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.ActiveLaplacianSchurCoercivity.under_active_rank_stall_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_bregman_margin_self_regulating_loss",
+      "title": "Chapter 14.7(8). Coordinate-Free Bregman-Margin Self-Regulating Loss Class Unifying Softmax CE, BCE/DPO, and InfoNCE/CLIP vs. MSE Reverse-Pull",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch13_BilateralConesBregmanQuenching/BregmanSelfQuenching.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.25",
+          "anchor": "thm-ch10-bregman-margin-loss",
+          "title": "Universal Bregman-Margin Simplicity-Bias Stopping, Dormant-Fiber Preservation, Logistic/DPO and InfoNCE/CLIP Instances, and MSE Reverse-Pull Converse",
+          "lean_theorems": [
+            "Paper.Chapters.Ch13_BilateralConesBregmanQuenching.BregmanSelfQuenching.universal_bregman_simplicity_stopping_dichotomy",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BregmanMarginSelfRegulatingLoss.lse_bregman_nonneg_0p10",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BregmanMarginSelfRegulatingLoss.logistic_dpo_is_bregman_margin_loss_and_self_attenuates",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BregmanMarginSelfRegulatingLoss.infoNCE_contrastive_is_bregman_margin_loss",
+            "Paper.Library.RatchetFlow.ConesAndBregman.BregmanMarginSelfRegulatingLoss.mse_fails_monotone_margin_attenuation_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_net_free_valley_test_generalization",
+      "title": "Chapter 14.8. Sample-Compression Corollary of Ratchet Stopping and Localized-Spike Memorization Non-Transfer",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/RatchetEnclosure/CompositionalL1MarginTransfer.lean",
+      "statements": [
+        {
+          "id": "Corollary 14.27",
+          "anchor": "thm-ch10-unseen-test-generalization",
+          "title": "Valley Test-Margin Transfer from Ratchet Stopping",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.RatchetEnclosure.CompositionalL1MarginTransfer.l1_logit_perturbation_factor_one_margin_transfer",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.CompositionalL1MarginTransfer.compositional_anisotropic_valley_test_margin_transfer",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.CompositionalL1MarginTransfer.arbitraryDepth_upperStack_l1_le",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.CompositionalL1MarginTransfer.adjoint_backprop_linf_le_colL1Norm",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.CompositionalL1MarginTransfer.finite_horizon_transverse_drift_le",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.PopulationValleyRisk.net_free_laplacian_valley_population_test_risk",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.PopulationValleyRisk.expected_trajectory_population_test_risk"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Proposition 14.28",
+          "anchor": "prop-ch10-memorization-nontransfer",
+          "title": "Converse: Non-Transfer of Arbitrary-Bias and Localized-Spike Memorization",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.RatchetEnclosure.NetFreeValleyTestGeneralization.general_bias_idiosyncratic_memorization_non_transfer",
+            "Paper.Chapters.Ch17_NecessitySufficiency.DataLaplacianNecessity.localized_kernel_spike_memorization_non_transfer",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.NetFreeValleyTestGeneralization.bspline_hat_spike_memorization_complete_collapse"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_jet_wavelet_activation",
+      "title": "Chapter 14. Unified Axiom (M2) Discrete-Jet Secant Regularity, Factor-1/6 Affine Floor, Zero-Subdivision Dual Bregman Envelopes, and All-Depth Parity Escape",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Definition/ModelAxioms/M2_OrderKJetMotherWavelet.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.1",
+          "anchor": "prop-ch10-tanh-nl-cs",
+          "title": "Finite-Scale Secant-to-2-Jet Identity, Single-Axiom Order-k_* Secant Regularity, and Factor-1/6 Affine Floor",
+          "lean_theorems": [
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.symSecant_diff_eq_jet2_div",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.symSecant_regularity",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.active_quantile_and_tail_bounds",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.universal_two_jet_affine_floor",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.jet2_affineAct_eq_zero",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.active_support_affine_floor"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 14.16",
+          "anchor": "prop-ch10-deep-closure-phase",
+          "title": "Zero-Subdivision Finite-Step Mother-Wavelet Secant-Divergence Micro-Curvature and Macro-Linear Envelopes",
+          "lean_theorems": [
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.secantDiv_bounds",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.secantDiv_micro_curv_bounds",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.secantDiv_macro_asymmetric_linear",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.layer_secantDiv_and_markov_tail"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 14.18",
+          "anchor": "thm-ch10-base-simplicity-wavelet",
+          "title": "Zero-Subdivision LSE Dual Envelopes, Affine Parity log 2 Barrier, and B-Spline Order-2 Non-Vacuity Witness",
+          "lean_theorems": [
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.lseBregman_nonneg",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.lseBregman_le_spread",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.lseBregman_le_target_residual_attenuated",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.lseBregman_micro_attenuated_sq",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.affineAct_mlp_parity_risk_ge_log_two",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.bSpline1_m2_nonvacuity_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_order_k_mother_wavelet",
+      "title": "Chapter 14. Unified Order-k_* Discrete-Jet Mother-Wavelet Axiom (M2), Vandermonde Nonlinearity Floor, Automatic 2-Jet Descent, and Quotient Spike Silencing",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/JetKFiniteDifference.lean",
+      "statements": [
+        {
+          "id": "Proposition 14.1 (Order-k_*)",
+          "anchor": "prop-ch10-tanh-nl-cs",
+          "title": "Order-k_* Polynomial Annihilation and Vandermonde Stencil Nonlinearity Floor",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetKFiniteDifference.jetK_eq_binomial_sum",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetKFiniteDifference.jetK_poly_lt_eq_zero",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetKFiniteDifference.jetK_affine_eq_zero",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetKFiniteDifference.sum_choose_sq_eq_centralBinom",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetKFiniteDifference.orderK_vandermonde_polynomial_nonlinearity_floor",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.vector_affine_nonlinearity_floor"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 14.18 (Order-k_*)",
+          "anchor": "thm-ch10-base-simplicity-wavelet",
+          "title": "Automatic High-Jet-to-2-Jet Descent and Arbitrary-Depth Parity Escape",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.JetKFiniteDifference.jetK_le_pow_two_mul_exists_jet2",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.automatic_twoJet_and_arbitrary_depth_escape",
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.derived_active_ball_secant_floor"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 14.22 (Order-k_*)",
+          "anchor": "thm-ch10-wavelet-rms-spike-immunity",
+          "title": "Quotient Mother-Wavelet Dual Frame and Two-Sided RMSNorm Spike Silencing Across All k_* >= 2",
+          "lean_theorems": [
+            "Paper.Definition.ModelAxioms.M2_OrderKJetMotherWavelet.OrderKJetMotherWavelet.quotient_spike_silencing_and_bulk_gram",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.OrderKMotherWavelet.unboundedPiecewiseRampOrder3Witness_zero_spike_and_escape"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_horizon_free_deep_closure",
+      "title": "Chapter 14.7. Horizon-Free Gauss-Newton / Cross-Entropy Polynomial Goal Amplification and Row-Delocalized Outlier Pairing Control",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/GaussNewtonHarmonicDecay.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.21",
+          "anchor": "thm-ch10-zero-tube-lono-discharge",
+          "title": "Factorized Gauss-Newton Contraction, (T, eta)-Free Polynomial CE Goal Amplification, and Row-Delocalized O(1/m) Outlier Pairing",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.GaussNewtonHarmonicDecay.gauss_newton_contraction_le_self",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.GaussNewtonHarmonicDecay.coupled_gn_residual_step_and_product",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.GaussNewtonHarmonicDecay.ce_harmonic_residual_telescoping_log_bound",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.GaussNewtonHarmonicDecay.ce_polynomial_goal_amplification_bound",
+            "Paper.Chapters.AppA_SupportingLemmas.BaseSimplicityMinibatch.ce_polynomial_goal_perturbation_closure",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.HorizonFreeDeepClosure.subset_energy_l2_contrast_outlier_pairing_bound",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.HorizonFreeDeepClosure.subset_energy_markov_outlier_pairing_bound"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch11_random_label_dichotomy",
+      "title": "Chapter 11.1. First-Principles Uniform Random-Label High-Frequency Energy Allocation and All-Step Unseen-Test Risk Floor",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Chapters/Ch14_CrossHessianSpectralDepth/RandomLabelDichotomy.lean",
+      "statements": [
+        {
+          "id": "Theorem 11.3(2)",
+          "anchor": "thm-4-2",
+          "title": "First-Principles Random-Label Zero Coarse Drift, Orthogonal Energy Allocation, and All-Step Unseen-Test CE Risk >= log C",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.PillarNecessity.RandomLabelDichotomy.random_label_expected_coarse_gradient_zero",
+            "Paper.Library.CoherentFitting.PillarNecessity.RandomLabelDichotomy.random_label_pointwise_total_energy",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.RandomLabelDichotomy.random_label_expected_coarse_and_memorization_energy",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.RandomLabelDichotomy.structured_vs_random_energy_dichotomy",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.RandomLabelDichotomy.random_label_all_step_test_margin_corr_zero",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.RandomLabelDichotomy.random_label_all_step_unseen_test_ce_loss_ge_log_card"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch13_trunk_dispersion_ratio",
+      "title": "Chapter 13.2. Within-Valley Trunk-Dispersion-Tolerant Rotating-Axis Random-Reshuffling Multilayer Ratio Law",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/GateMismatchRatio.lean",
+      "statements": [
+        {
+          "id": "Theorem 13.6(3)",
+          "anchor": "thm-hinge-vanilla-ratio",
+          "title": "Trunk-Dispersion-Tolerant Multi-Epoch Random-Reshuffling Private-to-Coherent Sensitivity Ratio Law",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.GateMismatchRatio.per_sample_trunk_gradient_mismatch_bound",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.TrunkDispersionRatio.batch_coherent_work_floor_under_dispersion",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.TrunkDispersionRatio.multilayer_rotating_rr_private_to_coherent_ratio_under_dispersion",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.TrunkDispersionRatio.multilayer_rotating_rr_clean_private_ratio",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.TrunkDispersionRatio.multilayer_rotating_rr_mislabeled_private_ratio",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.GateMismatchRatio.multilayer_rr_ratio_under_gate_mismatch"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch13_trunk_dispersion_discharge",
+      "title": "Chapter 13.3. Arbitrary-Depth Order-k_* Anchor-Slope-Stable Margin and Trunk Dispersion Discharge into Rotating-Axis Random Reshuffling",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/Core/TrunkDispersionDischarge.lean",
+      "statements": [
+        {
+          "id": "Theorem 13.4(3) (M2 Discharge)",
+          "anchor": "thm-hinge-vanilla-ratio",
+          "title": "Symmetric-Secant Anchor Slope Stability, Multilayer Margin and Trunk Lipschitzness, Poincare Variance Discharge, and Zero-Scale Kink Obstruction",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.TrunkDispersionDischarge.vecNorm_hadamard_le",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.TrunkDispersionDischarge.symSecant_anchor_slope_stability",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.TrunkDispersionDischarge.multilayer_m2_anchor_trunk_and_margin_lipschitz",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.TrunkDispersionDischarge.step_gate_off_kink_anchor_stability",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.Core.TrunkDispersionDischarge.poincare_valley_trunk_variance_discharge",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.MultilayerSensitivityRatio.discharged_m2_valley_rotating_rr_ratio",
+            "Paper.Chapters.Ch14_CrossHessianSpectralDepth.MultilayerSensitivityRatio.kink_straddling_zero_scale_obstruction_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_borel_spike_active_closure",
+      "title": "Chapter 14.7. Constant-Secant Tail Borel-Schur Absorption, (T, eta, N, m)-Free Active-Shell Polynomial Closure, and Bare Square-Matrix Obstructions",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/PillarNecessity/WaveletNecessityBarriers.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.23 (Borel Spike Bridge)",
+          "anchor": "thm-ch10-wavelet-rms-spike-immunity",
+          "title": "Constant-Secant Tail Borel-Schur Annihilation vs. Sign-Flipping Kink XOR and Quadratic-Tail Spike Converses",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.PillarNecessity.WaveletNecessityBarriers.tail_outlier_monopoly_exceeds_floor"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 14.21(2) (N,m-Free Closure)",
+          "anchor": "thm-ch10-zero-tube-lono-discharge",
+          "title": "Active-Oracle N-Free Residual Floor, Quadratic-to-Harmonic Polynomial Closure, Abstract (M2) Bulk/L4 Bounds, and Bare Square-Matrix Obstructions",
+          "lean_theorems": [
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.ActiveLaplacianSchurCoercivity.active_subspace_oracle_dual_energy_floor",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.ActiveLaplacianSchurCoercivity.active_shell_coercivity_gradient_floor",
+            "Paper.Library.RatchetFlow.HyperbolicCoupled.ActiveLaplacianSchurCoercivity.active_laplacian_shell_finite_horizon_stopping",
+            "Paper.Library.CoherentFitting.PillarNecessity.WaveletNecessityBarriers.wavelet_ratchet_necessity_tetrad",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.BregmanDischarge.AbstractDischarge.bregman_full_trajectory_discharge",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.BregmanDischarge.EmpiricalCEDischarge.bregman_empirical_ce_trajectory_discharge"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_anti_monopoly_valley_iff",
+      "title": "Chapter 14.7. Single-Neuron Valley Exclusivity IFF, Cross-Entropy Self-Quenching Braking, and Active-Shell Subrank Complement Routing",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/PillarNecessity/AntiMonopolyValleyIFF.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.21(2) (Anti-Monopoly IFF)",
+          "anchor": "thm-ch10-zero-tube-lono-discharge",
+          "title": "Single-Neuron Half-Space Valley Exclusivity Equivalence, CE Self-Quenching Braking, Active Complement Routing, and Shifted Dead-Zone Converse",
+          "lean_theorems": [
+            "Paper.Chapters.AppA_SupportingLemmas.TwoPhaseJetClosure.OrderKJetMotherWavelet.single_neuron_valley_exclusivity_iff",
+            "Paper.Library.CoherentFitting.PillarNecessity.SingleNeuronSelfQuenching.OrderKJetMotherWavelet.signed_single_neuron_convex_hull_impossibility",
+            "Paper.Library.CoherentFitting.PillarNecessity.SingleNeuronSelfQuenching.ce_self_quenching_braking_and_euler_cap",
+            "Paper.Library.CoherentFitting.PillarNecessity.SingleNeuronSelfQuenching.multiclass_small_amplitude_non_braking_witness",
+            "Paper.Library.CoherentFitting.PillarNecessity.AntiMonopolyValleyIFF.active_shell_subrank_complement_routing",
+            "Paper.Library.CoherentFitting.PillarNecessity.AntiMonopolyValleyIFF.shifted_dead_zone_zero_backprop_converse"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch13_bottom_up_fa_peeling_cascade",
+      "title": "Chapter 13.2. Bottom-Up Feedback-Alignment Peeling Cascade, Input-Laplacian SNR Retention, and O(t^{-2}) Fine-Tuning CE-SGD Transition",
+      "latex": "paper/chapters/ch15_spacetime_ratchet_closure/s02_temporal_ratchet_morphism_pullback_ignition.tex",
+      "lean_module": "lean/Paper/Chapters/Ch15_SpacetimeRatchetClosure/PullbackIgnition.lean",
+      "statements": [
+        {
+          "id": "Theorem 13.4",
+          "anchor": "thm-bottom-up-fa-peeling",
+          "title": "Bottom-Up FA Peeling and Laplacian-Retention Cascade",
+          "lean_theorems": [
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.PullbackIgnition.feedback_alignment_to_backprop_transition",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.PullbackIgnition.batchnorm_common_mode_reset",
+            "Paper.Library.CoherentFitting.RandomEnsemble.MultihopMultiClassIgnition.multihopMultiClassGoodEvent_prob",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.RandomBiasShellIgnition.randomBiasShellIgnition_prob"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_autonomous_m2_two_layer_and_xor_escape",
+      "title": "Chapter 14.7(1). Autonomous Order-k_* Mother-Wavelet Overlapping CE-SGD Arrival and Macroscopic Two-Jet Parity Escape",
+      "latex": "paper/chapters/ch17_necessity_sufficiency/s03_initialization_necessity_sufficiency.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/PillarNecessity/LazyNTKParityFreeze.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.22(1)",
+          "anchor": "thm-init-necessity-sufficiency",
+          "title": "Autonomous Order-k_* Mother-Wavelet CE-SGD and Two-Jet Escape (2-Layer & XOR)",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.PillarNecessity.LazyNTKParityFreeze.lazy_ntk_linearization_xor_risk_ge_log_two",
+            "Paper.Chapters.Ch17_NecessitySufficiency.OverlappingArrival.TwoLayerArrivalTheorem.overlapping_init_two_layer_m2_cesgd_arrival",
+            "Paper.Library.CoherentFitting.PillarNecessity.XORSimultaneousStep.xorDiagState_frob_and_step",
+            "Paper.Chapters.Ch17_NecessitySufficiency.SimultaneousXORTwoJetEscape.simultaneous_two_layer_m2_xor_two_jet_escape"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_phase_zero_contrast_birth",
+      "title": "Chapter 15.3. Phase-0 Second-Jet Contrast Birth on Zero-Centroid Tasks",
+      "latex": "paper/chapters/ch15_spacetime_ratchet_closure/s03_flagship_simultaneous_cesgd_closure.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/PhaseZeroContrastBirth.lean",
+      "statements": [
+        {
+          "id": "Proposition 15.8",
+          "anchor": "prop-ch15-phase-zero-birth",
+          "title": "Phase-0 Second-Jet Contrast Birth on Zero-Centroid Tasks",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.PhaseZeroContrastBirth.phase0_symmetric_pair_second_diff_identity",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.PhaseZeroContrastBirth.phase0_second_jet_quadratic_contrast_birth",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.PhaseZeroContrastBirth.phase0_multiclass_covariance_contrast_birth",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.PhaseZeroContrastBirth.phase0_xor_and_concentric_shell_witness",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.PhaseZeroContrastBirth.phase0_to_phase1_xor_trajectory_lift"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_autonomous_m2_bare_multilayer_bootstrap",
+      "title": "Chapter 14.7(2). Arbitrary-Depth Bare Multilayer Order-k_* Mother-Wavelet Anti-Trapped CE-SGD Bootstrap",
+      "latex": "paper/chapters/ch15_spacetime_ratchet_closure/s03_flagship_simultaneous_cesgd_closure.tex",
+      "lean_module": "lean/Paper/Chapters/Ch15_SpacetimeRatchetClosure/SimultaneousSpacetimeClosure.lean",
+      "statements": [
+        {
+          "id": "Theorem 14.22(2)",
+          "anchor": "thm-ch10-autonomous-m2-cesgd",
+          "title": "Bare Multilayer Order-k_* Mother-Wavelet Anti-Trapped CE-SGD Bootstrap",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.WaveletSpacetime.TwoPhaseDischarge.two_phase_nonlazy_full_trajectory_discharge",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.WaveletSpacetime.ProbabilisticClosure.bareMLP_spacetime_closure",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.WaveletSpacetime.ProbabilisticClosure.simMultiCESGDTraj_spacetime_closure_prob",
+            "Paper.Chapters.Ch16_RatchetEnclosure.EndToEnd.TwoPhaseDischargeCore.two_phase_general_nc_bregman_discharge",
+            "Paper.Chapters.Ch17_NecessitySufficiency.OverlappingArrival.GeneralWidthDepthArrival.overlapping_init_arbitrary_depth_m2_cesgd_arrival"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_density_valley_generalization",
+      "title": "Chapter 14.8(1). Measure-Weighted Valley-Laplacian Bilinear Dirichlet Energy, Factor-sqrt(2) Margin Transfer, and Depth-L-Free Test-Risk Ceiling",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/RatchetEnclosure/KernelDirichletIdentities.lean",
+      "statements": [
+        {
+          "id": "Corollary 14.27(1)",
+          "anchor": "thm-ch10-unseen-test-generalization",
+          "title": "Measure-Weighted Valley-Laplacian Test-Risk Ceiling and Disjoint-Draw / Hollow-Valley / High-Conductance Converses",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.RatchetEnclosure.KernelDirichletIdentities.kernelDirichlet_symm_and_mixture_polarization",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.KernelDirichletIdentities.kernelDirichlet_density_ratio_bounds",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.KernelDirichletIdentities.kernelCrossDirichlet_unbiased_two_sample",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.KernelDirichletIdentities.centerLogits_margin_invariant_and_contractive",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.KernelDirichletIdentities.l2_logit_perturbation_sqrt_two_margin_transfer",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.DensityValleyGeneralization.wide_dense_valley_two_scale_dispersion_le",
+            "Paper.Chapters.Ch16_RatchetEnclosure.ValleyLaplacianEnclosure.density_laplacian_valley_test_risk_ceiling",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.DensityValleyGeneralization.multi_valley_hierarchy_population_test_risk",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.DensityValleyGeneralization.disjoint_draw_pointwise_ratio_impossibility_witness",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.DensityValleyGeneralization.hollow_valley_starved_pocket_non_transfer_witness",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.DensityValleyGeneralization.unseparated_valley_high_conductance_converse"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch14_stopped_predictor_population_risk",
+      "title": "Chapter 14.8(2). Zero Test-Side Adaptivity, Pre-Training Cell Chebyshev Concentration, and Stopped-Predictor Population Risk",
+      "latex": "paper/chapters/appendix_a_proofs/s03a_supporting_lemmas_parts3_4.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/RatchetEnclosure/StoppedPredictorPopulationRisk.lean",
+      "statements": [
+        {
+          "id": "Corollary 14.27(2)",
+          "anchor": "thm-ch10-unseen-test-generalization",
+          "title": "Zero Test-Side Adaptivity Identity, Pre-Training Cell Chebyshev Operator Transfer, Factor-4 Witness, and Stopped-Predictor End-to-End Risk",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.RatchetEnclosure.StoppedPredictorPopulationRisk.test_side_zero_adaptivity_dirichlet_and_risk_identities",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.StoppedPredictorPopulationRisk.pre_training_cell_chebyshev_and_operator_transfer",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.StoppedPredictorPopulationRisk.cell_cross_to_self_factor_four_sharpness_witness",
+            "Paper.Chapters.Ch16_RatchetEnclosure.ValleyLaplacianEnclosure.stopped_predictor_end_to_end_population_and_test_risk_l2",
+            "Paper.Chapters.Ch16_RatchetEnclosure.ValleyLaplacianEnclosure.stopped_predictor_end_to_end_population_and_test_risk"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch04_DiscreteMultidimBirth",
+      "title": "Chapter 4.2. Smoothness-Free Finite-Stencil Discrete Multidimensional Rank Birth",
+      "latex": "paper/chapters/ch04_third_jet_cascades/s02_curvature_drift_multidimensional_rank_birth.tex",
+      "lean_module": "lean/Paper/Chapters/Ch04_ThirdJetCascades/DiscreteMultidimBirth.lean",
+      "statements": [
+        {
+          "id": "Theorem 4.1C",
+          "anchor": "thm-3-1c-discrete-multidim-birth",
+          "title": "Smoothness-Free Finite-Stencil Discrete Metric Birth",
+          "lean_theorems": [
+            "Paper.Chapters.Ch04_ThirdJetCascades.DiscreteMultidimBirth.discrete_awakening_identity",
+            "Paper.Chapters.Ch04_ThirdJetCascades.DiscreteMultidimBirth.discrete_gram_schur_factorization",
+            "Paper.Chapters.Ch04_ThirdJetCascades.DiscreteMultidimBirth.discrete_schur_rayleigh_sandwich_and_rank_jump",
+            "Paper.Chapters.Ch04_ThirdJetCascades.DiscreteMultidimBirth.discrete_multidim_finite_t_rank_birth",
+            "Paper.Chapters.Ch04_ThirdJetCascades.DiscreteMultidimBirth.finite_h_quantitative_agreement_with_multidim_rank_birth"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch16b_cylindrical_collapse",
+      "title": "Chapter 16B.1. Ambient Dimensional Collapse onto Uncut Macro-Valleys",
+      "latex": "paper/chapters/ch16b_dimensional_collapse/s01_ambient_cylindrical_collapse.tex",
+      "lean_module": "lean/Paper/Chapters/Ch16b_DimensionalCollapse/CylindricalCollapse.lean",
+      "statements": [
+        {
+          "id": "Theorem 16B.1",
+          "anchor": "thm-ch17-cylindrical-collapse",
+          "title": "Ambient Dimensional Collapse onto Uncut Macro-Valleys",
+          "lean_theorems": [
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CylindricalCollapse.cylindrical_cell_packing_and_ambient_collapse",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CylindricalCollapse.log_dim_perron_depth_contraction",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CylindricalCollapse.chernoff_balanced_cell_coverage",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CylindricalCollapse.cylindrical_ratchet_enclosure"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch16b_hierarchical_quotient_collapse",
+      "title": "Chapter 16B.2. Hierarchical Quotient Collapse along Tree-Like Data DAGs",
+      "latex": "paper/chapters/ch16b_dimensional_collapse/s02_hierarchical_quotient_collapse.tex",
+      "lean_module": "lean/Paper/Chapters/Ch16b_DimensionalCollapse/HierarchicalQuotientCollapse.lean",
+      "statements": [
+        {
+          "id": "Theorem 16B.2",
+          "anchor": "thm-ch17-hierarchical-quotient-collapse",
+          "title": "Hierarchical Quotient Collapse along Tree-Like Data DAGs",
+          "lean_theorems": [
+            "Paper.Chapters.Ch16b_DimensionalCollapse.HierarchicalQuotientCollapse.chain_quotient_vs_flat_product_covering",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.HierarchicalQuotientCollapse.tree_dag_vs_flat_product_covering",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.HierarchicalQuotientCollapse.two_stage_dimensional_collapse_chain",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.HierarchicalQuotientCollapse.hierarchical_dag_label_spectral_cutoff",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.HierarchicalQuotientCollapse.layerwise_quotient_error_telescope",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.HierarchicalQuotientCollapse.terminal_class_chernoff_and_hierarchical_ratchet_enclosure"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch16b_spectral_search_collapse",
+      "title": "Chapter 16B.3. Spectral Search Collapse without Combinatorial Enumeration",
+      "latex": "paper/chapters/ch16b_dimensional_collapse/s03_spectral_search_collapse.tex",
+      "lean_module": "lean/Paper/Chapters/Ch16b_DimensionalCollapse/SpectralSearchCollapse.lean",
+      "statements": [
+        {
+          "id": "Proposition 16B.3",
+          "anchor": "prop-ch17-spectral-search-collapse",
+          "title": "Spectral Search Collapse without Combinatorial Enumeration",
+          "lean_theorems": [
+            "Paper.Chapters.Ch16b_DimensionalCollapse.SpectralSearchCollapse.adaptive_probe_exact_bounds",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.SpectralSearchCollapse.randomized_adaptive_probe_exact_bounds",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.SpectralSearchCollapse.k_parity_adaptive_search_collapse",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.SpectralSearchCollapse.zero_enumeration_t0_alignment_dichotomy",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.SpectralSearchCollapse.zero_enum_staircase_vs_parity_collapse"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch16b_curse_return_converse",
+      "title": "Chapter 16B.4. Return of the Curse of Dimensionality on Flat Spectra",
+      "latex": "paper/chapters/ch16b_dimensional_collapse/s04_return_of_the_curse.tex",
+      "lean_module": "lean/Paper/Chapters/Ch16b_DimensionalCollapse/CurseReturnConverse.lean",
+      "statements": [
+        {
+          "id": "Proposition 16B.4",
+          "anchor": "prop-ch17-curse-return-converse",
+          "title": "Return of the Curse of Dimensionality on Flat Spectra",
+          "lean_theorems": [
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CurseReturnConverse.contrast_volume_cell_lower_bound",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CurseReturnConverse.starved_cell_of_full_dim_contrast",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CurseReturnConverse.curse_return_composed_non_transfer_converse",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CurseReturnConverse.hypercube_hamming_laplacian_dLap_subsetParity",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CurseReturnConverse.hypercube_walsh_spectral_markov_sync",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.CurseReturnConverse.hypercube_valley_contrast_dichotomy"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_deterministic_epoch_holonomy_descent",
+      "title": "Chapter 15.3 (Pillar). Deterministic Without-Replacement Epoch-Holonomy Descent",
+      "latex": "paper/chapters/ch15_spacetime_ratchet_closure/s03_flagship_simultaneous_cesgd_closure.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/RatchetEnclosure/MinibatchHolonomy/DeterministicEpochHolonomyDescent.lean",
+      "statements": [
+        {
+          "id": "Theorem 15.5 (Epoch Holonomy)",
+          "anchor": "thm-ch10-autonomous-m2-cesgd",
+          "title": "Deterministic Without-Replacement Epoch Macro-Step Commutator and Arrival",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.RatchetEnclosure.MinibatchHolonomy.DeterministicEpochHolonomyDescent.epoch_partition_sum_eq_full_grad",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.MinibatchHolonomy.DeterministicEpochHolonomyDescent.epoch_macro_step_commutator_identity",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.MinibatchHolonomy.DeterministicEpochHolonomyDescent.two_batch_discrete_levy_commutator",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.MinibatchHolonomy.DeterministicEpochHolonomyDescent.deterministic_epoch_bregmanMarginLoss_arrival",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.MinibatchHolonomy.DeterministicEpochHolonomyDescent.witness_eight_sample_two_batch_epoch_arrival"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_phase_one_spd_drift_weyl",
+      "title": "Chapter 15.3 (Pillar). Stage-by-Stage SPD Drift and Loewner Cone Entry",
+      "latex": "paper/chapters/ch15_spacetime_ratchet_closure/s03_flagship_simultaneous_cesgd_closure.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/RatchetEnclosure/MinibatchHolonomy/PhaseOneSPDDriftLoewner.lean",
+      "statements": [
+        {
+          "id": "Theorem 15.5 (Phase I Cone Entry)",
+          "anchor": "thm-ch10-autonomous-m2-cesgd",
+          "title": "Loewner Matrix Perturbation and Stage-by-Stage SPD Drift Cone Entry",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.RatchetEnclosure.MinibatchHolonomy.PhaseOneSPDDriftLoewner.loewner_matrix_perturbation_sigma_min",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.MinibatchHolonomy.PhaseOneSPDDriftLoewner.phaseOneHorizon_bounds",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.MinibatchHolonomy.PhaseOneSPDDriftLoewner.phase1_stage_by_stage_spd_drift_cone_entry"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_non_frozen_second_jet_coherent_ally",
+      "title": "Chapter 15.3 (Pillar). Non-Frozen Second-Jet Coherent Hidden Ally and Constant-eta Discharge",
+      "latex": "paper/chapters/ch15_spacetime_ratchet_closure/s03_flagship_simultaneous_cesgd_closure.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/NonFrozenSecondJetCoherentAlly.lean",
+      "statements": [
+        {
+          "id": "Theorem 15.5 (Non-Frozen 2-Jet Ally)",
+          "anchor": "thm-ch10-autonomous-m2-cesgd",
+          "title": "Multilinear Carry Decomposition, Second-Jet Coherent Hidden Ally, and Constant-eta Discharge",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.NonFrozenSecondJetCoherentAlly.multilinear_prod_carry_decomp",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.NonFrozenSecondJetCoherentAlly.second_jet_coherent_hidden_ally_one_step",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.NonFrozenSecondJetCoherentAlly.nonfrozen_second_jet_constant_eta_discharge",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.NonFrozenSecondJetCoherentAlly.second_jet_t2_secant_agreement_ally_one_step",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.EpochHolonomySecondJetAlly.epoch_nonfrozen_second_jet_ally_one_step",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.EpochHolonomySecondJetWitness.epoch_nonfrozen_second_jet_ally_nonvacuous_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_affine_augmented_bare_relu_schur",
+      "title": "Chapter 15.3 (Pillar). 2x2 Affine-Augmented Bare ReLU Schur Floor and DC Gauge",
+      "latex": "paper/chapters/ch15_spacetime_ratchet_closure/s03_flagship_simultaneous_cesgd_closure.tex",
+      "lean_module": "lean/Paper/Library/CoherentFitting/SpacetimeClosure/AffineAugmentedBareReLUSchur.lean",
+      "statements": [
+        {
+          "id": "Theorem 15.5 (Affine Schur)",
+          "anchor": "thm-ch10-autonomous-m2-cesgd",
+          "title": "Affine-Augmented Bare ReLU Gradient Floor, DC Counterexample Resolution, and Bias Gauge",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.SpacetimeClosure.AffineAugmentedBareReLUSchur.affine_augmented_bare_relu_gradient_floor",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.AffineAugmentedBareReLUSchur.bare_relu_dc_counterexample_resolved",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.AffineAugmentedBareReLUSchur.valley_balanced_measure_markov_active_bulk",
+            "Paper.Library.CoherentFitting.SpacetimeClosure.AffineAugmentedBareReLUSchur.dc_cancelling_bias_gauge_identity"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch16_c_valley_anisotropic_enclosure",
+      "title": "Chapter 16.2 (Pillar). 2x2 Anisotropic Filter and Macro-Valley Borel Enclosure",
+      "latex": "paper/chapters/ch16_finite_ratchet_enclosure/s02_valley_laplacian_test_enclosure.tex",
+      "lean_module": "lean/Paper/Chapters/Ch16_RatchetEnclosure/CValleyAnisotropicEnclosure.lean",
+      "statements": [
+        {
+          "id": "Corollary 16.9",
+          "anchor": "cor-ch16-moment-concentration",
+          "title": "Fourth-Moment Chebyshev and Bounded-Valley Sub-Gaussian Empirical Dispersion Concentration",
+          "lean_theorems": [
+            "Paper.Library.CoherentFitting.RatchetEnclosure.PopulationMomentClosure.empirical_second_moment_chebyshev_concentration",
+            "Paper.Library.CoherentFitting.RatchetEnclosure.PopulationMomentClosure.bounded_support_empirical_dispersion_log_concentration"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Proposition 16.2 & Corollary 16.3 (C-Valley Anisotropic)",
+          "anchor": "prop-ch16-wall2-eintra",
+          "title": "Anisotropic Directional SNR Amplification, Gain Impossibility, and C-Valley Borel Test-Risk Enclosure",
+          "lean_theorems": [
+            "Paper.Chapters.Ch16_RatchetEnclosure.CValleyAnisotropicEnclosure.anisotropic_directional_snr_amplification",
+            "Paper.Chapters.Ch16_RatchetEnclosure.CValleyAnisotropicEnclosure.coherent_gain_le_opNorm_impossibility",
+            "Paper.Chapters.Ch16_RatchetEnclosure.CValleyAnisotropicEnclosure.c_valley_coarse_borel_test_risk_enclosure",
+            "Paper.Chapters.Ch16_RatchetEnclosure.CValleyAnisotropicEnclosure.c_valley_coarse_borel_test_risk_of_ce_loss",
+            "Paper.Chapters.Ch16_RatchetEnclosure.CValleyAnisotropicEnclosure.unitCube_c_valley_anisotropic_nonvacuous_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch16_master_composition",
+      "title": "Chapter 16.2 (Pillar). End-to-End Dependency Closure and Master Ratchet Enclosure Composition",
+      "latex": "paper/chapters/ch16_finite_ratchet_enclosure/s02_valley_laplacian_test_enclosure.tex",
+      "lean_module": "lean/Paper/Chapters/Ch16_RatchetEnclosure/MasterCompositionTheorem.lean",
+      "statements": [
+        {
+          "id": "Corollary 16.9 (End-to-End Composition)",
+          "anchor": "cor-ch16-end-to-end-ratchet",
+          "title": "Transitive Proof-Term Dependency Closure and Shared-Architecture Master Composition",
+          "lean_theorems": [
+            "Paper.Chapters.Ch16_RatchetEnclosure.EndToEnd.EndToEndDependencyClosure.ch15_16_end_to_end_dependency_closure",
+            "Paper.Chapters.Ch16_RatchetEnclosure.MasterCompositionTheorem.master_ratchet_enclosure_composition"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch07_finite_ensemble_abel_wavelet_bridge",
+      "title": "Chapter 7 (Pillar). Finite-Ensemble Abel Wavelet Bridge and Finite Subspace Restriction",
+      "latex": "paper/chapters/ch07_mother_wavelets/s02_jet_mother_wavelets_concrete_witnesses.tex",
+      "lean_module": "lean/Paper/Chapters/Ch07_MotherWavelets/FiniteEnsembleAbelWaveletBridge.lean",
+      "statements": [
+        {
+          "id": "Proposition 7.8 (Abel Wavelet Bridge)",
+          "anchor": "sec-ch2",
+          "title": "Finite-Lattice Abel Summation, Slope Ensemble Bridge, and Finite Subspace Restriction",
+          "lean_theorems": [
+            "Paper.Chapters.Ch07_MotherWavelets.FiniteEnsembleAbelWaveletBridge.abel_summation_finite_lattice",
+            "Paper.Chapters.Ch07_MotherWavelets.FiniteEnsembleAbelWaveletBridge.relu_pointwise_slope_ensemble_to_wavelet",
+            "Paper.Chapters.Ch07_MotherWavelets.FiniteEnsembleAbelWaveletBridge.OrderKJetMotherWavelet.finite_ensemble_slope_bridge",
+            "Paper.Chapters.Ch07_MotherWavelets.FiniteEnsembleAbelWaveletBridge.finite_subspace_restriction_replaces_mosco"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch17_pure_minibatch_parity_breakout",
+      "title": "Chapter 17.3 (Pillar). Pure Mini-Batch B=3 Parity-Saddle Breakout",
+      "latex": "paper/chapters/ch17_necessity_sufficiency/s03_initialization_necessity_sufficiency.tex",
+      "lean_module": "lean/Paper/Chapters/Ch17_NecessitySufficiency/PureMiniBatchParityBreakout.lean",
+      "statements": [
+        {
+          "id": "Theorem 17.4(2) (B=3 Parity Breakout)",
+          "anchor": "thm-init-necessity-sufficiency",
+          "title": "Uniform and Cyclic Pure Mini-Batch B=3 Parity Expected/Lyapunov Arrival and XOR Breakout",
+          "lean_theorems": [
+            "Paper.Chapters.Ch17_NecessitySufficiency.PureMiniBatchParityBreakout.uniform_pure_B3_parity_expected_arrival",
+            "Paper.Chapters.Ch17_NecessitySufficiency.PureMiniBatchParityBreakout.cyclic_pure_B3_parity_lyapunov_arrival",
+            "Paper.Chapters.Ch17_NecessitySufficiency.PureMiniBatchParityBreakout.m2_pure_B3_xor_breakout_witness"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "ch15_unfrozen_euler_ratchet",
+      "title": "Main Theorem I: Unfrozen Ratchet Closure, 1:1 Co-Evolution, and Sharp Step-Ratio Boundary",
+      "latex": "paper/chapters/ch15_spacetime_ratchet_closure/s03_flagship_simultaneous_cesgd_closure.tex",
+      "lean_module": "lean/Paper/Chapters/Ch15_SpacetimeRatchetClosure/UnfrozenEulerRatchetClosure.lean",
+      "statements": [
+        {
+          "id": "Main Theorem I",
+          "title": "Unfrozen Ratchet Closure, 1:1 Homogeneous ReLU Co-Evolution, and Sharp (1 + Lambda_goal)^{-2} Converse",
+          "lean_theorems": [
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.UnfrozenEulerRatchetClosure.two_layer_homogeneous_relu_euler_contraction_and_equal_rate_closure",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.UnfrozenEulerRatchetClosure.decoupled_stencil_phase1b_unfrozen_ratchet_closure",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.UnfrozenEulerRatchetClosure.bounded_nonhomogeneous_quadratic_step_ceiling_converse"
+          ],
+          "experiments": [],
+          "anchor": "thm-ch15-unfrozen-euler-ratchet"
+        },
+        {
+          "id": "Corollary 12.16",
+          "title": "Equal-Rate 1:1 Homogeneous ReLU Macroscopic-Ball Test-Risk Enclosure",
+          "lean_theorems": [
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.UnfrozenEulerRatchetClosure.equal_rate_relu_macroscopic_ball_test_enclosure",
+            "Paper.Chapters.Ch16_RatchetEnclosure.MasterCompositionTheorem.equal_rate_relu_macroscopic_ball_test_enclosure"
+          ],
+          "experiments": [],
+          "anchor": "cor-ch16-equal-rate-macroscopic-enclosure"
+        }
+      ]
+    },
+    {
+      "id": "ch15_multimodal_power_folding",
+      "title": "Main Theorem II: Autonomous 2^P -> C Multimodal Folding and Coarse-to-Fine Quenching Cascade",
+      "latex": "paper/chapters/ch15_spacetime_ratchet_closure/s03_flagship_simultaneous_cesgd_closure.tex",
+      "lean_module": "lean/Paper/Chapters/Ch15_SpacetimeRatchetClosure/MultimodalPowerFolding.lean",
+      "statements": [
+        {
+          "id": "Main Theorem II",
+          "title": "Autonomous 2^P -> C Multimodal Folding from Data-Blind Initialization and Valley-Fusion Enclosure",
+          "lean_theorems": [
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.MultimodalPowerFolding.relu_symSecant_exact_second_jet_curvature",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.MultimodalPowerFolding.multimodal_hypercube_zero_centroid_and_linear_failure",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.MultimodalPowerFolding.rademacher_power_amplification_folds_exp_valleys",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.MultimodalPowerFolding.rademacher_curved_secant_power_amplification",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.MultimodalPowerFolding.foldedHypercubeNet_rank1_gram_floor",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.MultimodalPowerFolding.coarse_quench_to_fine_power_folding_handoff",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.MultimodalPowerFolding.coarse_quench_to_fine_curved_power_folding_handoff",
+            "Paper.Chapters.Ch15_SpacetimeRatchetClosure.MultimodalPowerFolding.silu_curved_secant_folding_witness"
+          ],
+          "experiments": [],
+          "anchor": "thm-ch15-multimodal-power-folding"
+        }
+      ]
+    },
+    {
+      "id": "ch16b_binary_xor_tree_boundary",
+      "title": "Stage 2 Binary XOR-Tree Impossibility vs. Staircase Exposure Boundary",
+      "latex": "paper/chapters/ch16b_dimensional_collapse/s02_hierarchical_quotient_collapse.tex",
+      "lean_module": "lean/Paper/Chapters/Ch16b_DimensionalCollapse/BinaryXORTreeBoundary.lean",
+      "statements": [
+        {
+          "id": "Theorem 16B.5",
+          "title": "Binary XOR-Tree Impossibility vs. Two-Stage Staircase Exposure Boundary for Autonomous Quotient Discovery",
+          "lean_theorems": [
+            "Paper.Chapters.Ch16b_DimensionalCollapse.BinaryXORTreeBoundary.binary_xor_tree_linear_tables_yet_full_parity_impossibility",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.BinaryXORTreeBoundary.parity_second_order_contrast_zero",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.BinaryXORTreeBoundary.staircase_exposed_dag_two_stage_discharge",
+            "Paper.Chapters.Ch16b_DimensionalCollapse.BinaryXORTreeBoundary.staircase_exposed_dag_vs_xor_tree_dichotomy"
+          ],
+          "experiments": [],
+          "anchor": "thm-ch17-xor-tree-staircase-boundary"
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "book2_carry_cochain_algebra",
+      "title": "Book II, Chapter 15.1. Polymorphic Step-2 Carry Cochain Algebra and Abelianization Kernel",
+      "latex": "paper/chapters/ch18_limit_purged_calculus/s01_log_linear_scaling_calculus.tex",
+      "lean_module": "lean/Paper/Chapters/Ch18_LimitPurgedCalculus/CarryCochainAlgebra.lean",
+      "statements": [
+        {
+          "id": "Theorem 15.2",
+          "anchor": "thm-part5-carry-cochain-algebra",
+          "title": "Step-2 Carry Cochain Group, Cup-Product Split, and Abelianization Kernel",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.CarryCochainAlgebra.carryMul_assoc",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.CarryCochainAlgebra.discrete_leibniz_coboundary",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.CarryCochainAlgebra.carryPath_eq_aw_cup",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.CarryCochainAlgebra.carryPath_snd_sym_skew_split",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.CarryCochainAlgebra.carry_commutator_eq_two_skewCup",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.CarryCochainAlgebra.abelianize_carryMul",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.CarryCochainAlgebra.noncomm_witness_over_Q"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "book2_tropical_operating_polytopes",
+      "title": "Book II, Chapter 16.1. Ordered-Field Log-Tropical Operating Polytopes and Farkas Recession Cones",
+      "latex": "paper/chapters/ch18_limit_purged_calculus/s02_finite_core_separation.tex",
+      "lean_module": "lean/Paper/Chapters/Ch18_LimitPurgedCalculus/TropicalOperatingPolytopes.lean",
+      "statements": [
+        {
+          "id": "Theorem 16.4 (Ordered-Field Farkas Polytope)",
+          "anchor": "thm-part5-operating-window-triangle",
+          "title": "Ordered-Field Farkas Dual Cycle, Trivial Recession Cone, and Wall-Deleted Recession Rays",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.TropicalOperatingPolytopes.farkas_infeasibility_of_dual_cycle",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.TropicalOperatingPolytopes.operatingPolytope_nonempty_iff",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.TropicalOperatingPolytopes.farkas_positive_cycle_no_recession_ray",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.TropicalOperatingPolytopes.operatingPolytope_rat_nonvacuity"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    },
+    {
+      "id": "book2_ordered_field_borel_schur",
+      "title": "Book II, Chapter 17.1. Ordered-Field Split-Borel-Schur Algebra and Causal Cone Compression Semigroups",
+      "latex": "paper/chapters/ch18c_scale_native_positioning/index.tex",
+      "lean_module": "lean/Paper/Chapters/Ch18_LimitPurgedCalculus/OrderedFieldBorelSchur.lean",
+      "statements": [
+        {
+          "id": "Theorem 17.1",
+          "anchor": "thm-part5-borel-schur-sos",
+          "title": "Ordered-Field Split-Borel Invariance, Rational SOS, and Polynomial Matrix AM-GM",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.OrderedFieldBorelSchur.split_borel_unipotent_shear_invariance",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.OrderedFieldBorelSchur.quadForm_two_eq_rational_sos",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.OrderedFieldBorelSchur.quadForm_two_pos_of_schur",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.OrderedFieldBorelSchur.ordered_field_poly_amgm_fin",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.OrderedFieldBorelSchur.ordered_field_matrix_amgm_two",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.OrderedFieldBorelSchur.rat_ordered_field_borel_schur_witness"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Theorem 17.3",
+          "anchor": "thm-part5-cone-compression-semigroup",
+          "title": "Reversible SO^+(1, 1, F) versus Causal Cone Compression Semigroup",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.OrderedFieldBorelSchur.cayleyLorentz_det_and_minkowski",
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.OrderedFieldBorelSchur.causal_cone_compression_semigroup"
+          ],
+          "experiments": []
+        },
+        {
+          "id": "Proposition 17.5",
+          "anchor": "prop-part5-r1-vs-r2-noncomm-boundary",
+          "title": "Scalar Commutativity at r = 1 vs. Anisotropic Amplification at r >= 2",
+          "lean_theorems": [
+            "Paper.Chapters.Ch18_LimitPurgedCalculus.OrderedFieldBorelSchur.anisotropic_noncommutative_conjugation_amplification"
+          ],
+          "experiments": []
+        }
+      ],
+      "experiments": []
+    }
+  ],
+  "experiments": {}
+}
